@@ -1,0 +1,354 @@
+[
+  {
+    "id": "q01",
+    "question": "Does the Universal Declaration of Human Rights say anything about torture?",
+    "type": "article",
+    "doc_ids": [
+      "doc_028"
+    ],
+    "title": "Universal Declaration of Human Rights",
+    "article": "Article 5",
+    "answer_quote": "No one shall be subjected to torture or to cruel, inhuman or degrading treatment or punishment"
+  },
+  {
+    "id": "q02",
+    "question": "Can someone under 18 be sentenced to death under the ICCPR?",
+    "type": "article",
+    "doc_ids": [
+      "doc_031"
+    ],
+    "title": "International Covenant on Civil and Political Rights",
+    "article": "Article 6",
+    "answer_quote": "Sentence of death shall not be imposed for crimes committed by persons below eighteen years of age"
+  },
+  {
+    "id": "q03",
+    "question": "Who is considered a refugee under the 1951 Refugee Convention?",
+    "type": "article",
+    "doc_ids": [
+      "doc_056"
+    ],
+    "title": "Convention relating to the Status of Refugees",
+    "article": "Article 1",
+    "answer_quote": "well-founded fear of being persecuted"
+  },
+  {
+    "id": "q04",
+    "question": "Can a country send a refugee back to a place where their life would be in danger?",
+    "type": "everyday",
+    "doc_ids": [
+      "doc_056"
+    ],
+    "title": "Convention relating to the Status of Refugees",
+    "article": "Article 33",
+    "answer_quote": "No Contracting State shall expel or return"
+  },
+  {
+    "id": "q05",
+    "question": "How does the Convention on the Rights of the Child define a child?",
+    "type": "article",
+    "doc_ids": [
+      "doc_053"
+    ],
+    "title": "Convention on the Rights of the Child",
+    "article": "Article 1",
+    "answer_quote": "every human being below the age of eighteen years"
+  },
+  {
+    "id": "q06",
+    "question": "What acts count as genocide?",
+    "type": "article",
+    "doc_ids": [
+      "doc_015"
+    ],
+    "title": "Convention on the Prevention and Punishment of the Crime of Genocide",
+    "article": "Article 2",
+    "answer_quote": "with intent to destroy, in whole or in part, a national, ethnical, racial or religious group"
+  },
+  {
+    "id": "q07",
+    "question": "How does the Convention against Torture define torture?",
+    "type": "article",
+    "doc_ids": [
+      "doc_060"
+    ],
+    "title": "Convention against Torture and Other Cruel Inhuman or Degrading Treatment or Punishment",
+    "article": "Article I",
+    "answer_quote": "severe pain or suffering, whether physical or mental"
+  },
+  {
+    "id": "q08",
+    "question": "Under the Convention against Torture, can a government use a war or an emergency as an excuse to torture people?",
+    "type": "everyday",
+    "doc_ids": [
+      "doc_060"
+    ],
+    "title": "Convention against Torture and Other Cruel Inhuman or Degrading Treatment or Punishment",
+    "article": "Article 2",
+    "answer_quote": "No exceptional circumstances whatsoever"
+  },
+  {
+    "id": "q09",
+    "question": "Which crimes can the International Criminal Court judge?",
+    "type": "article",
+    "doc_ids": [
+      "doc_013"
+    ],
+    "title": "Rome Statute of the International Criminal Court",
+    "article": "Article 5",
+    "answer_quote": "The jurisdiction of the Court shall be limited to the most serious crimes"
+  },
+  {
+    "id": "q10",
+    "question": "Can the International Criminal Court try a 16-year-old?",
+    "type": "everyday",
+    "doc_ids": [
+      "doc_013"
+    ],
+    "title": "Rome Statute of the International Criminal Court",
+    "article": "Article 26",
+    "answer_quote": "who was under the age of 18 at the time"
+  },
+  {
+    "id": "q11",
+    "question": "Under the ILO Equal Remuneration Convention, must men and women be paid the same for work of equal value?",
+    "type": "everyday",
+    "doc_ids": [
+      "doc_142"
+    ],
+    "title": "Equal Remuneration Convention",
+    "article": "Article 2",
+    "answer_quote": "ensure the application to all workers of the principle of equal remuneration"
+  },
+  {
+    "id": "q12",
+    "question": "What does CEDAW mean by discrimination against women?",
+    "type": "article",
+    "doc_ids": [
+      "doc_002"
+    ],
+    "title": "CEDAW",
+    "article": "Article I",
+    "answer_quote": "the term \"discrimination against women\" shall mean"
+  },
+  {
+    "id": "q13",
+    "question": "Can armies send soldiers under 18 into combat under the Optional Protocol on children in armed conflict?",
+    "type": "everyday",
+    "doc_ids": [
+      "doc_055"
+    ],
+    "title": "Optional Protocol to the Convention on the Rights of the Child on the involvement of children in armed conflicts",
+    "article": "Article 1",
+    "answer_quote": "who have not attained the age of 18 years do not take a direct part in hostilities"
+  },
+  {
+    "id": "q14",
+    "question": "How must prisoners of war be treated under the Third Geneva Convention?",
+    "type": "article",
+    "doc_ids": [
+      "doc_091"
+    ],
+    "title": "Geneva Convention relative to the Treatment of Prisoners of War",
+    "article": "Article 13",
+    "answer_quote": "Prisoners of war must at all times be humanely treated"
+  },
+  {
+    "id": "q15",
+    "question": "According to The Laws of War on Land, how must prisoners of war be treated?",
+    "type": "old-style",
+    "doc_ids": [
+      "doc_099"
+    ],
+    "title": "The Laws of War on Land",
+    "article": "Article 63",
+    "answer_quote": "They must be humanely treated."
+  },
+  {
+    "id": "q16",
+    "question": "Is pillage allowed during war under the Hague Convention on the laws of war on land?",
+    "type": "article",
+    "doc_ids": [
+      "doc_016"
+    ],
+    "title": "Convention with Respect to the Laws and Customs of War on Land",
+    "article": "Article 47",
+    "answer_quote": "Pillage is formally prohibited."
+  },
+  {
+    "id": "q17",
+    "question": "Should men and women prisoners be kept in separate prisons?",
+    "type": "no-article",
+    "doc_ids": [
+      "doc_049"
+    ],
+    "title": "Standard Minimum Rules for the Treatment of Prisoners",
+    "article": null,
+    "answer_quote": "Men and women shall so far as possible be detained in separate institutions"
+  },
+  {
+    "id": "q18",
+    "question": "What do the Basic Principles for the Treatment of Prisoners say about dignity?",
+    "type": "no-article",
+    "doc_ids": [
+      "doc_050"
+    ],
+    "title": "Basic Principles for the Treatment of Prisoners",
+    "article": null,
+    "answer_quote": "All prisoners shall be treated with the respect due to their inherent dignity"
+  },
+  {
+    "id": "q19",
+    "question": "Who are internally displaced persons?",
+    "type": "no-article",
+    "doc_ids": [
+      "doc_059"
+    ],
+    "title": "Guiding Principles on Internal Displacement",
+    "article": null,
+    "answer_quote": "internally displaced persons are persons or groups of persons who have been forced or obliged to flee"
+  },
+  {
+    "id": "q20",
+    "question": "Is a treaty valid if it conflicts with a peremptory norm of international law?",
+    "type": "article",
+    "doc_ids": [
+      "doc_024"
+    ],
+    "title": "Vienna Convention on the Law of Treaties",
+    "article": "Article 53",
+    "answer_quote": "A treaty is void if, at the time of its conclusion, it conflicts with a peremptory norm"
+  },
+  {
+    "id": "q21",
+    "question": "Do countries have to respect the treaties they sign?",
+    "type": "everyday",
+    "doc_ids": [
+      "doc_024"
+    ],
+    "title": "Vienna Convention on the Law of Treaties",
+    "article": "Article 26",
+    "answer_quote": "Every treaty in force is binding upon the parties to it and must be performed by them in good faith"
+  },
+  {
+    "id": "q22",
+    "question": "If a foreigner is arrested, must the police tell them they can contact their consulate?",
+    "type": "everyday",
+    "doc_ids": [
+      "doc_083"
+    ],
+    "title": "Vienna Convention on Consular Relations",
+    "article": "Article 36",
+    "answer_quote": "shall inform the person concerned without delay of his rights"
+  },
+  {
+    "id": "q23",
+    "question": "Can UN member states threaten or use force against other countries?",
+    "type": "article",
+    "doc_ids": [
+      "doc_001"
+    ],
+    "title": "UN Charter",
+    "article": "Article 2",
+    "answer_quote": "refrain in their international relations from the threat or use of force"
+  },
+  {
+    "id": "q24",
+    "question": "Does the UN Charter allow self-defence?",
+    "type": "article",
+    "doc_ids": [
+      "doc_001"
+    ],
+    "title": "UN Charter",
+    "article": "Article 51",
+    "answer_quote": "inherent right of individual or collective self-defense"
+  },
+  {
+    "id": "q25",
+    "question": "Does the ICESCR protect the right to work?",
+    "type": "article",
+    "doc_ids": [
+      "doc_029"
+    ],
+    "title": "International Covenant on Economic Social and Cultural Rights",
+    "article": "Article 6",
+    "answer_quote": "recognize the right to work"
+  },
+  {
+    "id": "q26",
+    "question": "Can indigenous peoples be moved from their lands without their agreement?",
+    "type": "everyday",
+    "doc_ids": [
+      "doc_135"
+    ],
+    "title": "Declaration on the Rights of Indigenous Peoples",
+    "article": "Article 10",
+    "answer_quote": "No relocation shall take place without the free, prior and informed consent"
+  },
+  {
+    "id": "q27",
+    "question": "How does the ICERD define racial discrimination?",
+    "type": "article",
+    "doc_ids": [
+      "doc_067"
+    ],
+    "title": "International Convention on the Elimination of All Forms of Racial Discrimination",
+    "article": "Article I",
+    "answer_quote": "the term \"racial discrimination\" shall mean"
+  },
+  {
+    "id": "q28",
+    "question": "How is slavery defined in the 1926 Slavery Convention?",
+    "type": "article",
+    "doc_ids": [
+      "doc_041"
+    ],
+    "title": "Slavery Servitude Forced Labour and Similar Institutions and Practices Convention",
+    "article": "Article I",
+    "answer_quote": "Slavery is the status or condition of a person over whom any or all of the powers attaching to the right of ownership are exercised"
+  },
+  {
+    "id": "q29",
+    "question": "What do the Beijing Rules say about the age of criminal responsibility?",
+    "type": "no-article",
+    "doc_ids": [
+      "doc_133"
+    ],
+    "title": "United Nations Standard Minimum Rules for the Administration of Juvenile Justice",
+    "article": null,
+    "answer_quote": "shall not be fixed at too low an age level"
+  },
+  {
+    "id": "q30",
+    "question": "What do the UN Principles for Older Persons say about food and housing?",
+    "type": "no-article",
+    "doc_ids": [
+      "doc_082"
+    ],
+    "title": "United Nations Principles for Older Persons",
+    "article": null,
+    "answer_quote": "Older persons should have access to adequate food, water, shelter"
+  },
+  {
+    "id": "q31",
+    "question": "Can a soldier avoid responsibility by saying he was following orders, under the Nuremberg Principles?",
+    "type": "no-article",
+    "doc_ids": [
+      "doc_113"
+    ],
+    "title": "Principles of International Law Recognized in the Charter of the Nuremberg Tribunal",
+    "article": null,
+    "answer_quote": "does not relieve him from responsibility under international law"
+  },
+  {
+    "id": "q32",
+    "question": "According to The Laws of War on Land, can armies use any means they want to harm the enemy?",
+    "type": "old-style",
+    "doc_ids": [
+      "doc_099"
+    ],
+    "title": "The Laws of War on Land",
+    "article": "Article 4",
+    "answer_quote": "The laws of war do not recognize in belligerents an unlimited liberty as to the means of injuring the enemy"
+  }
+]

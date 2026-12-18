@@ -1,0 +1,1834 @@
+{
+  "A_fixed": [
+    {
+      "id": "q01",
+      "type": "article",
+      "quote_rank": null,
+      "doc_rank": null,
+      "article_rank": null,
+      "top_results": [
+        "doc_061",
+        "doc_061",
+        "doc_060",
+        "doc_061",
+        "doc_064"
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "article",
+      "quote_rank": 2,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_031",
+        "doc_031",
+        "doc_031",
+        "doc_031",
+        "doc_013"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_056",
+        "doc_056",
+        "doc_056",
+        "doc_057",
+        "doc_056"
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "everyday",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_056",
+        "doc_058",
+        "doc_059",
+        "doc_056",
+        "doc_092"
+      ]
+    },
+    {
+      "id": "q05",
+      "type": "article",
+      "quote_rank": null,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_053",
+        "doc_053",
+        "doc_053",
+        "doc_053",
+        "doc_053"
+      ]
+    },
+    {
+      "id": "q06",
+      "type": "article",
+      "quote_rank": 2,
+      "doc_rank": 2,
+      "article_rank": null,
+      "top_results": [
+        "doc_017",
+        "doc_015",
+        "doc_013",
+        "doc_017",
+        "doc_015"
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_060",
+        "doc_060",
+        "doc_060",
+        "doc_061",
+        "doc_060"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "everyday",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_060",
+        "doc_060",
+        "doc_109",
+        "doc_091",
+        "doc_060"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "article",
+      "quote_rank": null,
+      "doc_rank": null,
+      "article_rank": null,
+      "top_results": [
+        "doc_020",
+        "doc_021",
+        "doc_113",
+        "doc_017",
+        "doc_021"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "everyday",
+      "quote_rank": 2,
+      "doc_rank": 2,
+      "article_rank": null,
+      "top_results": [
+        "doc_055",
+        "doc_013",
+        "doc_021",
+        "doc_022",
+        "doc_021"
+      ]
+    },
+    {
+      "id": "q11",
+      "type": "everyday",
+      "quote_rank": 3,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_142",
+        "doc_142",
+        "doc_142",
+        "doc_142",
+        "doc_141"
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "article",
+      "quote_rank": null,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_002",
+        "doc_002",
+        "doc_002",
+        "doc_002",
+        "doc_002"
+      ]
+    },
+    {
+      "id": "q13",
+      "type": "everyday",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_055",
+        "doc_055",
+        "doc_055",
+        "doc_055",
+        "doc_055"
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_091",
+        "doc_091",
+        "doc_091",
+        "doc_091",
+        "doc_091"
+      ]
+    },
+    {
+      "id": "q15",
+      "type": "old-style",
+      "quote_rank": 3,
+      "doc_rank": 2,
+      "article_rank": null,
+      "top_results": [
+        "doc_016",
+        "doc_099",
+        "doc_099",
+        "doc_016",
+        "doc_016"
+      ]
+    },
+    {
+      "id": "q16",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_016",
+        "doc_016",
+        "doc_093",
+        "doc_016",
+        "doc_099"
+      ]
+    },
+    {
+      "id": "q17",
+      "type": "no-article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_049",
+        "doc_012",
+        "doc_012",
+        "doc_049",
+        "doc_012"
+      ]
+    },
+    {
+      "id": "q18",
+      "type": "no-article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_050",
+        "doc_050",
+        "doc_050",
+        "doc_049",
+        "doc_051"
+      ]
+    },
+    {
+      "id": "q19",
+      "type": "no-article",
+      "quote_rank": 2,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_059",
+        "doc_059",
+        "doc_059",
+        "doc_059",
+        "doc_059"
+      ]
+    },
+    {
+      "id": "q20",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_024",
+        "doc_024",
+        "doc_024",
+        "doc_024",
+        "doc_024"
+      ]
+    },
+    {
+      "id": "q21",
+      "type": "everyday",
+      "quote_rank": null,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_024",
+        "doc_024",
+        "doc_024",
+        "doc_024",
+        "doc_026"
+      ]
+    },
+    {
+      "id": "q22",
+      "type": "everyday",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_083",
+        "doc_039",
+        "doc_013",
+        "doc_035",
+        "doc_063"
+      ]
+    },
+    {
+      "id": "q23",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_001",
+        "doc_001",
+        "doc_001",
+        "doc_093",
+        "doc_013"
+      ]
+    },
+    {
+      "id": "q24",
+      "type": "article",
+      "quote_rank": 2,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_001",
+        "doc_001",
+        "doc_001",
+        "doc_130",
+        "doc_001"
+      ]
+    },
+    {
+      "id": "q25",
+      "type": "article",
+      "quote_rank": 3,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_029",
+        "doc_029",
+        "doc_029",
+        "doc_029",
+        "doc_029"
+      ]
+    },
+    {
+      "id": "q26",
+      "type": "everyday",
+      "quote_rank": null,
+      "doc_rank": 5,
+      "article_rank": null,
+      "top_results": [
+        "doc_134",
+        "doc_134",
+        "doc_134",
+        "doc_134",
+        "doc_065"
+      ]
+    },
+    {
+      "id": "q27",
+      "type": "article",
+      "quote_rank": null,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_067",
+        "doc_067",
+        "doc_067",
+        "doc_067",
+        "doc_067"
+      ]
+    },
+    {
+      "id": "q28",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_041",
+        "doc_044",
+        "doc_044",
+        "doc_041",
+        "doc_041"
+      ]
+    },
+    {
+      "id": "q29",
+      "type": "no-article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_133",
+        "doc_133",
+        "doc_133",
+        "doc_133",
+        "doc_133"
+      ]
+    },
+    {
+      "id": "q30",
+      "type": "no-article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_082",
+        "doc_082",
+        "doc_082",
+        "doc_082",
+        "doc_082"
+      ]
+    },
+    {
+      "id": "q31",
+      "type": "no-article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_113",
+        "doc_113",
+        "doc_113",
+        "doc_064",
+        "doc_099"
+      ]
+    },
+    {
+      "id": "q32",
+      "type": "old-style",
+      "quote_rank": 4,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_099",
+        "doc_099",
+        "doc_099",
+        "doc_099",
+        "doc_099"
+      ]
+    }
+  ],
+  "B_recursive": [
+    {
+      "id": "q01",
+      "type": "article",
+      "quote_rank": null,
+      "doc_rank": null,
+      "article_rank": null,
+      "top_results": [
+        "doc_061",
+        "doc_061",
+        "doc_061",
+        "doc_060",
+        "doc_061"
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "article",
+      "quote_rank": 2,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_031",
+        "doc_031",
+        "doc_031",
+        "doc_013",
+        "doc_031"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "article",
+      "quote_rank": 4,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_056",
+        "doc_056",
+        "doc_056",
+        "doc_056",
+        "doc_056"
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "everyday",
+      "quote_rank": 3,
+      "doc_rank": 3,
+      "article_rank": null,
+      "top_results": [
+        "doc_058",
+        "doc_091",
+        "doc_056",
+        "doc_092",
+        "doc_112"
+      ]
+    },
+    {
+      "id": "q05",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_053",
+        "doc_053",
+        "doc_053",
+        "doc_053",
+        "doc_053"
+      ]
+    },
+    {
+      "id": "q06",
+      "type": "article",
+      "quote_rank": 2,
+      "doc_rank": 2,
+      "article_rank": null,
+      "top_results": [
+        "doc_013",
+        "doc_015",
+        "doc_017",
+        "doc_017",
+        "doc_015"
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_060",
+        "doc_061",
+        "doc_060",
+        "doc_060",
+        "doc_060"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "everyday",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_060",
+        "doc_060",
+        "doc_109",
+        "doc_091",
+        "doc_060"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "article",
+      "quote_rank": 5,
+      "doc_rank": 5,
+      "article_rank": null,
+      "top_results": [
+        "doc_020",
+        "doc_113",
+        "doc_021",
+        "doc_022",
+        "doc_013"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "everyday",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_013",
+        "doc_013",
+        "doc_055",
+        "doc_022",
+        "doc_013"
+      ]
+    },
+    {
+      "id": "q11",
+      "type": "everyday",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_142",
+        "doc_142",
+        "doc_142",
+        "doc_142",
+        "doc_142"
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_002",
+        "doc_002",
+        "doc_002",
+        "doc_002",
+        "doc_002"
+      ]
+    },
+    {
+      "id": "q13",
+      "type": "everyday",
+      "quote_rank": 2,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_055",
+        "doc_055",
+        "doc_055",
+        "doc_093",
+        "doc_055"
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "article",
+      "quote_rank": null,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_091",
+        "doc_091",
+        "doc_091",
+        "doc_091",
+        "doc_091"
+      ]
+    },
+    {
+      "id": "q15",
+      "type": "old-style",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_099",
+        "doc_016",
+        "doc_016",
+        "doc_016",
+        "doc_099"
+      ]
+    },
+    {
+      "id": "q16",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_016",
+        "doc_016",
+        "doc_016",
+        "doc_099",
+        "doc_021"
+      ]
+    },
+    {
+      "id": "q17",
+      "type": "no-article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_049",
+        "doc_049",
+        "doc_012",
+        "doc_049",
+        "doc_049"
+      ]
+    },
+    {
+      "id": "q18",
+      "type": "no-article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_050",
+        "doc_050",
+        "doc_050",
+        "doc_050",
+        "doc_020"
+      ]
+    },
+    {
+      "id": "q19",
+      "type": "no-article",
+      "quote_rank": 3,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_059",
+        "doc_059",
+        "doc_059",
+        "doc_059",
+        "doc_059"
+      ]
+    },
+    {
+      "id": "q20",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_024",
+        "doc_024",
+        "doc_024",
+        "doc_024",
+        "doc_024"
+      ]
+    },
+    {
+      "id": "q21",
+      "type": "everyday",
+      "quote_rank": null,
+      "doc_rank": 2,
+      "article_rank": null,
+      "top_results": [
+        "doc_104",
+        "doc_024",
+        "doc_026",
+        "doc_024",
+        "doc_024"
+      ]
+    },
+    {
+      "id": "q22",
+      "type": "everyday",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_083",
+        "doc_083",
+        "doc_051",
+        "doc_083",
+        "doc_149"
+      ]
+    },
+    {
+      "id": "q23",
+      "type": "article",
+      "quote_rank": null,
+      "doc_rank": 3,
+      "article_rank": null,
+      "top_results": [
+        "doc_122",
+        "doc_124",
+        "doc_001",
+        "doc_001",
+        "doc_013"
+      ]
+    },
+    {
+      "id": "q24",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_001",
+        "doc_001",
+        "doc_130",
+        "doc_001",
+        "doc_035"
+      ]
+    },
+    {
+      "id": "q25",
+      "type": "article",
+      "quote_rank": 2,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_029",
+        "doc_029",
+        "doc_029",
+        "doc_029",
+        "doc_029"
+      ]
+    },
+    {
+      "id": "q26",
+      "type": "everyday",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_065",
+        "doc_134",
+        "doc_135",
+        "doc_134",
+        "doc_065"
+      ]
+    },
+    {
+      "id": "q27",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_067",
+        "doc_067",
+        "doc_067",
+        "doc_067",
+        "doc_067"
+      ]
+    },
+    {
+      "id": "q28",
+      "type": "article",
+      "quote_rank": 3,
+      "doc_rank": 2,
+      "article_rank": null,
+      "top_results": [
+        "doc_044",
+        "doc_041",
+        "doc_041",
+        "doc_044",
+        "doc_041"
+      ]
+    },
+    {
+      "id": "q29",
+      "type": "no-article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_133",
+        "doc_133",
+        "doc_133",
+        "doc_133",
+        "doc_133"
+      ]
+    },
+    {
+      "id": "q30",
+      "type": "no-article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_082",
+        "doc_082",
+        "doc_082",
+        "doc_082",
+        "doc_082"
+      ]
+    },
+    {
+      "id": "q31",
+      "type": "no-article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_113",
+        "doc_113",
+        "doc_113",
+        "doc_059",
+        "doc_059"
+      ]
+    },
+    {
+      "id": "q32",
+      "type": "old-style",
+      "quote_rank": null,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_099",
+        "doc_099",
+        "doc_099",
+        "doc_099",
+        "doc_016"
+      ]
+    }
+  ],
+  "C_article": [
+    {
+      "id": "q01",
+      "type": "article",
+      "quote_rank": 2,
+      "doc_rank": 2,
+      "article_rank": 2,
+      "top_results": [
+        "doc_061 Article 2",
+        "doc_028 Article 5",
+        "doc_061 Article 12",
+        "doc_061 Article 1",
+        "doc_060"
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "top_results": [
+        "doc_031 Article 6",
+        "doc_031 Article 15",
+        "doc_112 Article 68",
+        "doc_031 Article 14",
+        "doc_031 Article 10"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "article",
+      "quote_rank": 5,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "top_results": [
+        "doc_056 Article 1",
+        "doc_056 Article 1",
+        "doc_056 Article 1",
+        "doc_056 Article 1",
+        "doc_056 Article 1"
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "everyday",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "top_results": [
+        "doc_056 Article 33",
+        "doc_058 Article 3",
+        "doc_091 Article 109",
+        "doc_091 Article 19",
+        "doc_059"
+      ]
+    },
+    {
+      "id": "q05",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "top_results": [
+        "doc_053 Article 1",
+        "doc_053 Article 2",
+        "doc_053 Article 25",
+        "doc_053 Article 42",
+        "doc_053 Article 8"
+      ]
+    },
+    {
+      "id": "q06",
+      "type": "article",
+      "quote_rank": 2,
+      "doc_rank": 2,
+      "article_rank": 2,
+      "top_results": [
+        "doc_013 Article 6",
+        "doc_015 Article 2",
+        "doc_015 Article 3",
+        "doc_017",
+        "doc_015 Article 6"
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "top_results": [
+        "doc_060 Article I",
+        "doc_061 Article 1",
+        "doc_060 Article 2",
+        "doc_060 Article 4",
+        "doc_060 Article 25"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "everyday",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "top_results": [
+        "doc_060 Article 2",
+        "doc_061 Article 3",
+        "doc_091 Article 99",
+        "doc_060 Article I",
+        "doc_060 Article 10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "article",
+      "quote_rank": 2,
+      "doc_rank": 2,
+      "article_rank": 2,
+      "top_results": [
+        "doc_020",
+        "doc_013 Article 5",
+        "doc_113",
+        "doc_021",
+        "doc_022"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "everyday",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "top_results": [
+        "doc_013 Article 26",
+        "doc_055",
+        "doc_022",
+        "doc_053 Article 38",
+        "doc_055 Article 2"
+      ]
+    },
+    {
+      "id": "q11",
+      "type": "everyday",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "top_results": [
+        "doc_142 Article 2",
+        "doc_142 Article 1",
+        "doc_142 Article 3",
+        "doc_142 Article 4",
+        "doc_142"
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "top_results": [
+        "doc_002 Article I",
+        "doc_002 Article 11",
+        "doc_002 Article 16",
+        "doc_002 Article 10",
+        "doc_002"
+      ]
+    },
+    {
+      "id": "q13",
+      "type": "everyday",
+      "quote_rank": 2,
+      "doc_rank": 1,
+      "article_rank": 2,
+      "top_results": [
+        "doc_055 Article 4",
+        "doc_055 Article 1",
+        "doc_055 Article 2",
+        "doc_055 Article 3",
+        "doc_093 Article 77"
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "top_results": [
+        "doc_091 Article 13",
+        "doc_091 Article 7",
+        "doc_091 Article 14",
+        "doc_091 Article 71",
+        "doc_091 Article 123"
+      ]
+    },
+    {
+      "id": "q15",
+      "type": "old-style",
+      "quote_rank": null,
+      "doc_rank": 2,
+      "article_rank": null,
+      "top_results": [
+        "doc_016 Article 4",
+        "doc_099 Article 23",
+        "doc_099 Article 75",
+        "doc_016 Article 7",
+        "doc_099 Article 61"
+      ]
+    },
+    {
+      "id": "q16",
+      "type": "article",
+      "quote_rank": 2,
+      "doc_rank": 1,
+      "article_rank": 2,
+      "top_results": [
+        "doc_016 Article 28",
+        "doc_016 Article 47",
+        "doc_016",
+        "doc_016",
+        "doc_099 Article 32"
+      ]
+    },
+    {
+      "id": "q17",
+      "type": "no-article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_049",
+        "doc_049",
+        "doc_012",
+        "doc_049",
+        "doc_049"
+      ]
+    },
+    {
+      "id": "q18",
+      "type": "no-article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_050",
+        "doc_050",
+        "doc_050",
+        "doc_050",
+        "doc_020"
+      ]
+    },
+    {
+      "id": "q19",
+      "type": "no-article",
+      "quote_rank": 3,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_059",
+        "doc_059",
+        "doc_059",
+        "doc_059",
+        "doc_059"
+      ]
+    },
+    {
+      "id": "q20",
+      "type": "article",
+      "quote_rank": 3,
+      "doc_rank": 1,
+      "article_rank": 3,
+      "top_results": [
+        "doc_024 Article 71",
+        "doc_024 Article 64",
+        "doc_024 Article 53",
+        "doc_024 Article 48",
+        "doc_024 Article 46"
+      ]
+    },
+    {
+      "id": "q21",
+      "type": "everyday",
+      "quote_rank": null,
+      "doc_rank": 2,
+      "article_rank": null,
+      "top_results": [
+        "doc_111 Article 6",
+        "doc_024 Article 12",
+        "doc_026 Article 1",
+        "doc_026 Article 7",
+        "doc_008 Article 4"
+      ]
+    },
+    {
+      "id": "q22",
+      "type": "everyday",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "top_results": [
+        "doc_083 Article 36",
+        "doc_083 Article 36",
+        "doc_051",
+        "doc_083 Article 22",
+        "doc_083 Article 41"
+      ]
+    },
+    {
+      "id": "q23",
+      "type": "article",
+      "quote_rank": null,
+      "doc_rank": 3,
+      "article_rank": null,
+      "top_results": [
+        "doc_122",
+        "doc_124",
+        "doc_001 Article 53",
+        "doc_001 Article 50",
+        "doc_001 Article 41"
+      ]
+    },
+    {
+      "id": "q24",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "top_results": [
+        "doc_001 Article 51",
+        "doc_035 Article 19",
+        "doc_034 Article 12",
+        "doc_130",
+        "doc_001 Article 14"
+      ]
+    },
+    {
+      "id": "q25",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "top_results": [
+        "doc_029 Article 6",
+        "doc_029 Article 8",
+        "doc_029 Article 8",
+        "doc_029 Article 9",
+        "doc_029 Article 7"
+      ]
+    },
+    {
+      "id": "q26",
+      "type": "everyday",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "top_results": [
+        "doc_135 Article 10",
+        "doc_065 Article 10",
+        "doc_134 Article 16",
+        "doc_065 Article 26",
+        "doc_065 Article 28"
+      ]
+    },
+    {
+      "id": "q27",
+      "type": "article",
+      "quote_rank": 2,
+      "doc_rank": 1,
+      "article_rank": 2,
+      "top_results": [
+        "doc_067 Article 2",
+        "doc_067 Article I",
+        "doc_067 Article 3",
+        "doc_067 Article 6",
+        "doc_067"
+      ]
+    },
+    {
+      "id": "q28",
+      "type": "article",
+      "quote_rank": 3,
+      "doc_rank": 2,
+      "article_rank": 3,
+      "top_results": [
+        "doc_044 Article 7",
+        "doc_041",
+        "doc_041 Article I",
+        "doc_044 Article 1",
+        "doc_041 Article 4"
+      ]
+    },
+    {
+      "id": "q29",
+      "type": "no-article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_133",
+        "doc_133",
+        "doc_133",
+        "doc_133",
+        "doc_133"
+      ]
+    },
+    {
+      "id": "q30",
+      "type": "no-article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_082",
+        "doc_082",
+        "doc_082",
+        "doc_082",
+        "doc_082"
+      ]
+    },
+    {
+      "id": "q31",
+      "type": "no-article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "top_results": [
+        "doc_113",
+        "doc_113",
+        "doc_113",
+        "doc_016 Article 8",
+        "doc_059"
+      ]
+    },
+    {
+      "id": "q32",
+      "type": "old-style",
+      "quote_rank": 3,
+      "doc_rank": 1,
+      "article_rank": 3,
+      "top_results": [
+        "doc_099 Article 62",
+        "doc_099 Article 32",
+        "doc_099 Article 4",
+        "doc_099 Article 19",
+        "doc_099 Article 71"
+      ]
+    }
+  ],
+  "C_whole_art": [
+    {
+      "id": "q01",
+      "type": "article",
+      "quote_rank": 2,
+      "doc_rank": 2,
+      "article_rank": 2,
+      "avg_chars": 483,
+      "top_results": [
+        "doc_061 Article 2",
+        "doc_028 Article 5",
+        "doc_061 Article 12",
+        "doc_061 Article 1",
+        "doc_060"
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "avg_chars": 1579,
+      "top_results": [
+        "doc_031 Article 6",
+        "doc_031 Article 15",
+        "doc_112 Article 68",
+        "doc_031 Article 14",
+        "doc_031 Article 10"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "article",
+      "quote_rank": 2,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "avg_chars": 1343,
+      "top_results": [
+        "doc_056 Article 1",
+        "doc_056 Article 1",
+        "doc_056 Article 1",
+        "doc_056 Article 3",
+        "doc_056"
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "everyday",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "avg_chars": 757,
+      "top_results": [
+        "doc_056 Article 33",
+        "doc_058 Article 3",
+        "doc_091 Article 109",
+        "doc_091 Article 19",
+        "doc_059"
+      ]
+    },
+    {
+      "id": "q05",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "avg_chars": 357,
+      "top_results": [
+        "doc_053 Article 1",
+        "doc_053 Article 2",
+        "doc_053 Article 25",
+        "doc_053 Article 42",
+        "doc_053 Article 8"
+      ]
+    },
+    {
+      "id": "q06",
+      "type": "article",
+      "quote_rank": 2,
+      "doc_rank": 2,
+      "article_rank": 2,
+      "avg_chars": 522,
+      "top_results": [
+        "doc_013 Article 6",
+        "doc_015 Article 2",
+        "doc_015 Article 3",
+        "doc_017",
+        "doc_015 Article 6"
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "avg_chars": 545,
+      "top_results": [
+        "doc_060 Article I",
+        "doc_061 Article 1",
+        "doc_060 Article 2",
+        "doc_060 Article 4",
+        "doc_060 Article 25"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "everyday",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "avg_chars": 561,
+      "top_results": [
+        "doc_060 Article 2",
+        "doc_061 Article 3",
+        "doc_091 Article 99",
+        "doc_060 Article I",
+        "doc_060 Article 10"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "article",
+      "quote_rank": 2,
+      "doc_rank": 2,
+      "article_rank": 2,
+      "avg_chars": 884,
+      "top_results": [
+        "doc_020",
+        "doc_013 Article 5",
+        "doc_113",
+        "doc_021",
+        "doc_022"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "everyday",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "avg_chars": 653,
+      "top_results": [
+        "doc_013 Article 26",
+        "doc_055",
+        "doc_022",
+        "doc_053 Article 38",
+        "doc_055 Article 2"
+      ]
+    },
+    {
+      "id": "q11",
+      "type": "everyday",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "avg_chars": 569,
+      "top_results": [
+        "doc_142 Article 2",
+        "doc_142 Article 1",
+        "doc_142 Article 3",
+        "doc_142 Article 4",
+        "doc_142"
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "avg_chars": 1331,
+      "top_results": [
+        "doc_002 Article I",
+        "doc_002 Article 11",
+        "doc_002 Article 16",
+        "doc_002 Article 10",
+        "doc_002"
+      ]
+    },
+    {
+      "id": "q13",
+      "type": "everyday",
+      "quote_rank": 2,
+      "doc_rank": 1,
+      "article_rank": 2,
+      "avg_chars": 826,
+      "top_results": [
+        "doc_055 Article 4",
+        "doc_055 Article 1",
+        "doc_055 Article 2",
+        "doc_055 Article 3",
+        "doc_093 Article 77"
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "avg_chars": 960,
+      "top_results": [
+        "doc_091 Article 13",
+        "doc_091 Article 7",
+        "doc_091 Article 14",
+        "doc_091 Article 71",
+        "doc_091 Article 123"
+      ]
+    },
+    {
+      "id": "q15",
+      "type": "old-style",
+      "quote_rank": null,
+      "doc_rank": 2,
+      "article_rank": null,
+      "avg_chars": 246,
+      "top_results": [
+        "doc_016 Article 4",
+        "doc_099 Article 23",
+        "doc_099 Article 75",
+        "doc_016 Article 7",
+        "doc_099 Article 61"
+      ]
+    },
+    {
+      "id": "q16",
+      "type": "article",
+      "quote_rank": 2,
+      "doc_rank": 1,
+      "article_rank": 2,
+      "avg_chars": 368,
+      "top_results": [
+        "doc_016 Article 28",
+        "doc_016 Article 47",
+        "doc_016",
+        "doc_016",
+        "doc_099 Article 32"
+      ]
+    },
+    {
+      "id": "q17",
+      "type": "no-article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "avg_chars": 619,
+      "top_results": [
+        "doc_049",
+        "doc_049",
+        "doc_012",
+        "doc_049",
+        "doc_049"
+      ]
+    },
+    {
+      "id": "q18",
+      "type": "no-article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "avg_chars": 637,
+      "top_results": [
+        "doc_050",
+        "doc_050",
+        "doc_050",
+        "doc_050",
+        "doc_020"
+      ]
+    },
+    {
+      "id": "q19",
+      "type": "no-article",
+      "quote_rank": 3,
+      "doc_rank": 1,
+      "article_rank": null,
+      "avg_chars": 668,
+      "top_results": [
+        "doc_059",
+        "doc_059",
+        "doc_059",
+        "doc_059",
+        "doc_059"
+      ]
+    },
+    {
+      "id": "q20",
+      "type": "article",
+      "quote_rank": 3,
+      "doc_rank": 1,
+      "article_rank": 3,
+      "avg_chars": 616,
+      "top_results": [
+        "doc_024 Article 71",
+        "doc_024 Article 64",
+        "doc_024 Article 53",
+        "doc_024 Article 48",
+        "doc_024 Article 46"
+      ]
+    },
+    {
+      "id": "q21",
+      "type": "everyday",
+      "quote_rank": null,
+      "doc_rank": 2,
+      "article_rank": null,
+      "avg_chars": 667,
+      "top_results": [
+        "doc_111 Article 6",
+        "doc_024 Article 12",
+        "doc_026 Article 1",
+        "doc_026 Article 7",
+        "doc_008 Article 4"
+      ]
+    },
+    {
+      "id": "q22",
+      "type": "everyday",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "avg_chars": 1532,
+      "top_results": [
+        "doc_083 Article 36",
+        "doc_051",
+        "doc_083 Article 22",
+        "doc_083 Article 41",
+        "doc_149 Article 16"
+      ]
+    },
+    {
+      "id": "q23",
+      "type": "article",
+      "quote_rank": null,
+      "doc_rank": 3,
+      "article_rank": null,
+      "avg_chars": 488,
+      "top_results": [
+        "doc_122",
+        "doc_124",
+        "doc_001 Article 53",
+        "doc_001 Article 50",
+        "doc_001 Article 41"
+      ]
+    },
+    {
+      "id": "q24",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "avg_chars": 733,
+      "top_results": [
+        "doc_001 Article 51",
+        "doc_035 Article 19",
+        "doc_034 Article 12",
+        "doc_130",
+        "doc_001 Article 14"
+      ]
+    },
+    {
+      "id": "q25",
+      "type": "article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "avg_chars": 711,
+      "top_results": [
+        "doc_029 Article 6",
+        "doc_029 Article 8",
+        "doc_029 Article 9",
+        "doc_029 Article 7",
+        "doc_029 Article 3"
+      ]
+    },
+    {
+      "id": "q26",
+      "type": "everyday",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": 1,
+      "avg_chars": 1185,
+      "top_results": [
+        "doc_135 Article 10",
+        "doc_065 Article 10",
+        "doc_134 Article 16",
+        "doc_065 Article 26",
+        "doc_065 Article 28"
+      ]
+    },
+    {
+      "id": "q27",
+      "type": "article",
+      "quote_rank": 2,
+      "doc_rank": 1,
+      "article_rank": 2,
+      "avg_chars": 891,
+      "top_results": [
+        "doc_067 Article 2",
+        "doc_067 Article I",
+        "doc_067 Article 3",
+        "doc_067 Article 6",
+        "doc_067"
+      ]
+    },
+    {
+      "id": "q28",
+      "type": "article",
+      "quote_rank": 3,
+      "doc_rank": 2,
+      "article_rank": 3,
+      "avg_chars": 1032,
+      "top_results": [
+        "doc_044 Article 7",
+        "doc_041",
+        "doc_041 Article I",
+        "doc_044 Article 1",
+        "doc_041 Article 4"
+      ]
+    },
+    {
+      "id": "q29",
+      "type": "no-article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "avg_chars": 758,
+      "top_results": [
+        "doc_133",
+        "doc_133",
+        "doc_133",
+        "doc_133",
+        "doc_133"
+      ]
+    },
+    {
+      "id": "q30",
+      "type": "no-article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "avg_chars": 581,
+      "top_results": [
+        "doc_082",
+        "doc_082",
+        "doc_082",
+        "doc_082",
+        "doc_082"
+      ]
+    },
+    {
+      "id": "q31",
+      "type": "no-article",
+      "quote_rank": 1,
+      "doc_rank": 1,
+      "article_rank": null,
+      "avg_chars": 803,
+      "top_results": [
+        "doc_113",
+        "doc_113",
+        "doc_113",
+        "doc_016 Article 8",
+        "doc_059"
+      ]
+    },
+    {
+      "id": "q32",
+      "type": "old-style",
+      "quote_rank": 3,
+      "doc_rank": 1,
+      "article_rank": 3,
+      "avg_chars": 263,
+      "top_results": [
+        "doc_099 Article 62",
+        "doc_099 Article 32",
+        "doc_099 Article 4",
+        "doc_099 Article 19",
+        "doc_099 Article 71"
+      ]
+    }
+  ]
+}
