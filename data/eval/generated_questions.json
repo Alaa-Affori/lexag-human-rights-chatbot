@@ -1,0 +1,1259 @@
+{
+  "model": "qwen/qwen3.8-27b",
+  "done_batches": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "dropped": [
+    {
+      "doc_id": "doc_001",
+      "article": "Article 102",
+      "question": "If a country signs a treaty but doesn't register it with the UN Secretariat, can they use it in a UN court under the UN Charter?",
+      "answer_quote": "No party to any such treaty or international agreement which has not been registered ... may invoke that treaty"
+    }
+  ],
+  "questions": [
+    {
+      "id": "g001",
+      "question": "Under the First Geneva Convention, what specific exemptions from military obligations does a civilian get if they shelter wounded soldiers?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_096"
+      ],
+      "title": "Convention for the Amelioration of the Condition of the Wounded in Armies in the Field",
+      "article": "Article 5",
+      "answer_quote": "exempted from billeting and from a portion of such war contributions"
+    },
+    {
+      "id": "g002",
+      "question": "According to the UNESCO Convention on Technical and Vocational Education, who are required to submit periodic reports on the measures adopted?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_155"
+      ],
+      "title": "Convention on Technical and Vocational Education",
+      "article": "Article 7",
+      "answer_quote": "The Contracting States shall specify, in periodic reports"
+    },
+    {
+      "id": "g003",
+      "question": "What does the Protocol to the Convention on Duties and Rights of States define as a form of participation in a military enterprise?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_116"
+      ],
+      "title": "Protocol to the Convention on Duties and Rights of States in the Even of Civil Strife",
+      "article": "Article 5",
+      "answer_quote": "contribution, supply or provision of arms and war material"
+    },
+    {
+      "id": "g004",
+      "question": "How are the periodic reports required by the Apartheid Convention to be transmitted to the Special Committee?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_072"
+      ],
+      "title": "International Convention on the Suppression and Punishment of the Crime of Apartheid",
+      "article": "Article VII",
+      "answer_quote": "transmitted through the Secretary-General of the United Nations"
+    },
+    {
+      "id": "g005",
+      "question": "What must states keep under systematic review to prevent torture according to the Declaration on the Protection of All Persons from Torture?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_061"
+      ],
+      "title": "Declaration on the Protection of All Persons from Being Subjected to Torture",
+      "article": "Article 6",
+      "answer_quote": "interrogation methods and practices as well as arrangements for the custody"
+    },
+    {
+      "id": "g006",
+      "question": "Under the Vienna Convention on the Law of Treaties, what are the two ways a state can lose the right to claim a treaty is invalid after learning about the facts?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_024"
+      ],
+      "title": "Vienna Convention on the Law of Treaties",
+      "article": "Article 45",
+      "answer_quote": "It shall have expressly agreed that the treaty is valid or remains in force"
+    },
+    {
+      "id": "g007",
+      "question": "How does the Environmental Modification Convention define 'environmental modification techniques'?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_121"
+      ],
+      "title": "Convention on the Prohibition of Military or Any Hostile Use of Environmental Modification Techniques",
+      "article": "Article II",
+      "answer_quote": "any technique for changing - through the deliberate manipulation of natural processes - the dynamics, composition or structure of the Earth"
+    },
+    {
+      "id": "g008",
+      "question": "According to the Protocol on Explosive Remnants of War, who is responsible for paying the costs of the Conference of High Contracting Parties?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_127"
+      ],
+      "title": "Protocol on Explosive Remnants of War",
+      "article": "Article 10",
+      "answer_quote": "The costs of the Conference of High Contracting Parties shall be borne by the High Contracting Parties"
+    },
+    {
+      "id": "g009",
+      "question": "What restriction does the Freedom of Association Convention place on conditions for obtaining legal personality for worker organizations?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_136"
+      ],
+      "title": "Freedom of Association and Protection of the Right to Organise Convention",
+      "article": "Article 7",
+      "answer_quote": "shall not be made subject to conditions of such a character as to restrict the application"
+    },
+    {
+      "id": "g010",
+      "question": "In the Geneva Convention for the Amelioration of the Condition of Wounded, Sick and Shipwrecked, which forces are covered if hostilities occur between land and naval forces?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_090"
+      ],
+      "title": "Geneva Convention for the Amelioration of the Condition of Wounded Sick and Shipwrecked Members of Armed Forces at Sea",
+      "article": "Article 4",
+      "answer_quote": "the provisions of the present Convention shall apply only to forces on board ship"
+    },
+    {
+      "id": "g011",
+      "question": "Under the Convention for the Suppression of Unlawful Acts Against the Safety of Maritime Navigation, what specific information must a state send to the Secretary-General after an offense occurs?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_040"
+      ],
+      "title": "Convention for the Suppression of Unlawful Acts Against the Safety of Maritime Navigation",
+      "article": "Article 15",
+      "answer_quote": "the circumstances of the offence"
+    },
+    {
+      "id": "g012",
+      "question": "According to the 1864 Geneva Convention, what is the legal status of sick and wounded soldiers captured by the enemy?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_103"
+      ],
+      "title": "Convention for the Amelioration of the Condition of the Wounded and Sick in Armies in the Field",
+      "article": "Article 2",
+      "answer_quote": "become prisoners of war"
+    },
+    {
+      "id": "g013",
+      "question": "Does the Protocol Against the Smuggling of Migrants apply to crimes that are not transnational or don't involve organized crime?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_011"
+      ],
+      "title": "Protocol Against the Smuggling of Migrants by Land Sea and Air",
+      "article": "Article 4",
+      "answer_quote": "where the offences are transnational in nature and involve an organized criminal group"
+    },
+    {
+      "id": "g014",
+      "question": "What does the UN Declaration on the Rights of Indigenous Peoples say states must do if indigenous cultural property was taken without consent?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_135"
+      ],
+      "title": "Declaration on the Rights of Indigenous Peoples",
+      "article": "Article 11",
+      "answer_quote": "provide redress through effective mechanisms"
+    },
+    {
+      "id": "g015",
+      "question": "How does the Declaration on the Elimination of All Forms of Intolerance characterize discrimination based on religion?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_069"
+      ],
+      "title": "Declaration on the Elimination of All Forms of Intolerance and of Discrimination",
+      "article": "Article 3",
+      "answer_quote": "constitutes an affront to human dignity"
+    },
+    {
+      "id": "g016",
+      "question": "According to the Convention on Maritime Neutrality, can a merchant ship that kept giving supplies to a warship from a neutral port get refueled there again?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_107"
+      ],
+      "title": "Convention on Maritime Neutrality",
+      "article": "Article 20",
+      "answer_quote": "shall not again receive stores and fuel in the same state"
+    },
+    {
+      "id": "g017",
+      "question": "Under the Migrant Workers Convention, does the ban on forced labor stop a country from requiring hard labor as a court-imposed criminal sentence?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_149"
+      ],
+      "title": "International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families",
+      "article": "Article 11",
+      "answer_quote": "shall not be held to preclude, in States where imprisonment with hard labour may be imposed"
+    },
+    {
+      "id": "g018",
+      "question": "How many years does the Firearms Protocol require countries to keep records for tracing illicitly manufactured or trafficked firearms?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_130"
+      ],
+      "title": "Protocol against the Illicit Manufacturing of and Trafficking in Firearms Their Parts",
+      "article": "Article 7",
+      "answer_quote": "for not less than ten years, of information in relation to firearms"
+    },
+    {
+      "id": "g019",
+      "question": "What does the International Convention for the Suppression of Terrorist Bombing ask states to do regarding the marking of explosives to help identify their origin?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_035"
+      ],
+      "title": "International Convention for the Suppression of Terrorist Bombing",
+      "article": "Article 15",
+      "answer_quote": "consultations on the development of standards for marking explosives in order to identify their origin"
+    },
+    {
+      "id": "g020",
+      "question": "Who must countries send their new laws about applying the Refugee Convention to, according to Article 36?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_056"
+      ],
+      "title": "Convention relating to the Status of Refugees",
+      "article": "Article 36",
+      "answer_quote": "communicate to the Secretary-General of the United Nations the laws and regulations"
+    },
+    {
+      "id": "g021",
+      "question": "Under CEDAW, are specialized agencies allowed to send reports to the Committee about how the Convention is being implemented in their specific areas?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_002"
+      ],
+      "title": "CEDAW",
+      "article": "Article 22",
+      "answer_quote": "The Committee may invite the specialized agencies to submit reports on the implementation"
+    },
+    {
+      "id": "g022",
+      "question": "According to the 1933 Convention on the Suppression of the Traffic in Women, what specific records and personal details must countries share about offenders who committed crimes across borders?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_042"
+      ],
+      "title": "International Convention for the Suppression of the Traffic in Women of Full Age",
+      "article": "Article 3",
+      "answer_quote": "Records of convictions, together with any useful and available information with regard to the offender"
+    },
+    {
+      "id": "g023",
+      "question": "In the Optional Protocol to the ICESCR, how long does a State Party have to submit its observations after receiving the Committee's findings on an inquiry?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_030"
+      ],
+      "title": "Optional Protocol to the International Covenant on Economic Social and Cultural Rights",
+      "article": "Article 11",
+      "answer_quote": "within six months of receiving the findings, comments and recommendations transmitted by the Committee"
+    },
+    {
+      "id": "g024",
+      "question": "According to the UN Convention Against Transnational Organized Crime, is an offense considered transnational if it happens in one country but has major effects in another?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_009"
+      ],
+      "title": "United Nations Convention Against Transnational Organized Crime",
+      "article": "Article 3",
+      "answer_quote": "It is committed in one State but has substantial effects in another State."
+    },
+    {
+      "id": "g025",
+      "question": "What kinds of programs and support does the Convention on the Worst Forms of Child Labor say members should use to help each other?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_046"
+      ],
+      "title": "Convention Concerning the Prohibition and Immediate Action for the Elimination of the Worst Forms of Child Labor",
+      "article": "Article 8",
+      "answer_quote": "support for social and economic development, poverty eradication programmes and universal education"
+    },
+    {
+      "id": "g026",
+      "question": "Under the Hague Convention for the Protection of Artistic and Scientific Institutions, what specific symbol is used to identify protected monuments?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_111"
+      ],
+      "title": "Treaty on the Protection of Artistic and Scientific Institutions and Historic Monuments",
+      "article": "Article 3",
+      "answer_quote": "red circle with a triple red sphere in the circle on a white background"
+    },
+    {
+      "id": "g027",
+      "question": "According to the Declaration on the Right to Development, who is considered the central subject of development?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_164"
+      ],
+      "title": "Declaration on the Right to Development",
+      "article": "Article 2",
+      "answer_quote": "The human person is the central subject of development"
+    },
+    {
+      "id": "g028",
+      "question": "What obligation does the Palermo Protocol impose on commercial carriers regarding passenger travel documents?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_010"
+      ],
+      "title": "Protocol to Prevent Suppress and Punish Trafficking in Persons Especially Women and Children",
+      "article": "Article 11",
+      "answer_quote": "ascertain that all passengers are in possession of the travel documents required"
+    },
+    {
+      "id": "g029",
+      "question": "Does the Declaration on the Human Rights of Individuals Who are not Nationals allow for the expulsion of aliens based on their race or religion?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_087"
+      ],
+      "title": "Declaration on the Human Rights of Individuals Who are not Nationals of the Country in which They Live",
+      "article": "Article 7",
+      "answer_quote": "Individual or collective expulsion of such aliens on grounds of race, colour, religion"
+    },
+    {
+      "id": "g030",
+      "question": "How many days does a Contracting State have to release a correction communique under the Convention on the International Right of Correction?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_074"
+      ],
+      "title": "Convention on the International Right of Correction",
+      "article": "Article 3",
+      "answer_quote": "not later than five clear days from the date of receiving a communique"
+    },
+    {
+      "id": "g031",
+      "question": "According to the Declaration on Race and Racial Prejudice, what specific administrative and legal measures should states use to supplement laws against racial discrimination?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_068"
+      ],
+      "title": "Declaration on Race and Racial Prejudice",
+      "article": "Article 6",
+      "answer_quote": "administrative machinery for the systematic investigation of instances of racial discrimination"
+    },
+    {
+      "id": "g032",
+      "question": "Under the Protocol Additional to the Geneva Conventions, are civilians or Red Cross societies allowed to help the wounded in occupied areas, and can they be punished for it?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_093"
+      ],
+      "title": "Protocol Additional to the Geneva Conventions of 12 August 1949",
+      "article": "Article 17",
+      "answer_quote": "No one shall be harmed, prosecuted, convicted or punished for such humanitarian acts"
+    },
+    {
+      "id": "g033",
+      "question": "What is required of states regarding the laws they pass to implement the Protocol Relating to the Status of Refugees?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_057"
+      ],
+      "title": "Protocol Relating to the Status of Refugees",
+      "article": "Article 3",
+      "answer_quote": "communicate to the Secretary-General of the United Nations the laws and regulations"
+    },
+    {
+      "id": "g034",
+      "question": "According to the International Convention Against Apartheid in Sports, what action must states take regarding sportsmen who have competed in South Africa?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_073"
+      ],
+      "title": "International Convention Against Apartheid in Sports",
+      "article": "Article 10",
+      "answer_quote": "prohibit entry into their countries of members of teams and individual sportsmen"
+    },
+    {
+      "id": "g035",
+      "question": "How does the UNESCO Declaration of Principles on Tolerance define tolerance in terms of diversity and human rights?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_071"
+      ],
+      "title": "United Nations UNESCO Declaration of Principles on Tolerance",
+      "article": "Article 1",
+      "answer_quote": "respect, acceptance and appreciation of the rich diversity of our world's cultures"
+    },
+    {
+      "id": "g036",
+      "question": "According to the Treaty relating to the Use of Submarines and Noxious Gases in Warfare, why did the signatory powers decide to accept the prohibition on using submarines as commerce destroyers?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_104"
+      ],
+      "title": "Treaty relating to the Use of Submarines and Noxious Gases in Warfare",
+      "article": "Article 4",
+      "answer_quote": "practical impossibility of using submarines as commerce destroyers without violating"
+    },
+    {
+      "id": "g037",
+      "question": "Under Article I of the International Covenant on Civil and Political Rights, what does the right of self-determination allow peoples to do regarding their political status?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_031"
+      ],
+      "title": "International Covenant on Civil and Political Rights",
+      "article": "Article I",
+      "answer_quote": "freely determine their political status and freely pursue their economic, social and cultural development"
+    },
+    {
+      "id": "g038",
+      "question": "Can medical personnel be forced to perform tasks that conflict with their humanitarian mission under the Protocol Additional to the Geneva Conventions?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_094"
+      ],
+      "title": "Protocol Additional to the Geneva Conventions of 12 August 1949",
+      "article": "Article 9",
+      "answer_quote": "They shall not be compelled to carry out tasks which are not compatible with their humanitarian mission"
+    },
+    {
+      "id": "g039",
+      "question": "If a prisoner of war's personal effects are not returned upon repatriation, what document must the Detaining Power provide according to the Geneva Convention relative to the Treatment of Prisoners of War?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_091"
+      ],
+      "title": "Geneva Convention relative to the Treatment of Prisoners of War",
+      "article": "Article 68",
+      "answer_quote": "a statement, signed by a responsible officer, showing all available information regarding the reasons"
+    },
+    {
+      "id": "g040",
+      "question": "In which specific situations does the Convention on Prohibitions or Restrictions on the Use of Certain Conventional Weapons apply?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_122"
+      ],
+      "title": "Convention on Prohibitions or Restrictions on the Use of Certain Conventional Weapons",
+      "article": "Article 1",
+      "answer_quote": "in the situations referred to in Article 2 common to the Geneva Conventions of 12 August 1949"
+    },
+    {
+      "id": "g041",
+      "question": "According to the Convention relating to the Status of Stateless Persons, how should housing treatment for stateless people compare to that of other foreigners?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_086"
+      ],
+      "title": "Convention relating to the Status of Stateless Persons",
+      "article": "Article 21",
+      "answer_quote": "not less favourable than that accorded to aliens generally in the same circumstances"
+    },
+    {
+      "id": "g042",
+      "question": "What kind of protection does the Workers' Representatives Convention say employees get if they are fired for being a worker representative?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_138"
+      ],
+      "title": "Workers' Representatives Convention",
+      "article": "Article 1",
+      "answer_quote": "effective protection against any act prejudicial to them, including dismissal"
+    },
+    {
+      "id": "g043",
+      "question": "In the Convention concerning the Protection of Wages, when must privileged wage debts be paid compared to ordinary creditor claims during bankruptcy?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_152"
+      ],
+      "title": "Convention concerning the Protection of Wages",
+      "article": "Article 11",
+      "answer_quote": "paid in full before ordinary creditors may establish any claim"
+    },
+    {
+      "id": "g044",
+      "question": "Can the right to life under the Second Optional Protocol be suspended during emergencies according to the ICCPR?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_033"
+      ],
+      "title": "Second Optional Protocol to the International Covenant on Civil and Political Rights",
+      "article": "Article 6",
+      "answer_quote": "shall not be subject to any derogation under article 4 of the Covenant"
+    },
+    {
+      "id": "g045",
+      "question": "If a husband changes his nationality, does the Convention on the Nationality of Married Women allow his wife to keep her original nationality?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_008"
+      ],
+      "title": "Convention on the Nationality of Married Women",
+      "article": "Article 2",
+      "answer_quote": "shall prevent the retention of its nationality by the wife of such national"
+    },
+    {
+      "id": "g046",
+      "question": "According to the ILO Convention on Employment Promotion and Protection against Unemployment, who are the specific groups of people that member states should try to help find jobs through special programs?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_148"
+      ],
+      "title": "Convention concerning Employment Promotion and Protection against Unemployment",
+      "article": "Article 8",
+      "answer_quote": "women, young workers, disabled persons, older workers, the long-term unemployed, migrant workers"
+    },
+    {
+      "id": "g047",
+      "question": "Under the Protocol additional to the Geneva Conventions, when is the Red Cross allowed to use the distinctive emblem?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_095"
+      ],
+      "title": "Protocol additional to the Geneva Conventions of 12 August 1949",
+      "article": "Article 4",
+      "answer_quote": "in exceptional circumstances and to facilitate their work"
+    },
+    {
+      "id": "g048",
+      "question": "What specific grounds for discrimination are prohibited when treating wounded or sick soldiers under the Geneva Convention for the Amelioration of the Condition of the Wounded and Sick?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_089"
+      ],
+      "title": "Geneva Convention for the Amelioration of the Condition of the Wounded and Sick in Armed Forces in the Field",
+      "article": "Article 12",
+      "answer_quote": "without any adverse distinction founded on sex, race, nationality, religion, political opinions, or any other similar criteria"
+    },
+    {
+      "id": "g049",
+      "question": "What does the Declaration on Social Progress and Development say governments should do regarding land ownership to promote social justice?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_162"
+      ],
+      "title": "Declaration on Social Progress and Development",
+      "article": "Article 18",
+      "answer_quote": "the ownership and use of land will be made to serve best the objectives of social justice"
+    },
+    {
+      "id": "g050",
+      "question": "What behavioral standard must members of the Sub-Committee on Prevention follow regarding the nature of their duties when visiting a State Party, according to the Optional Protocol to the Convention Against Torture?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_062"
+      ],
+      "title": "Optional Protocol to the Convention Against Torture and Other Cruel Inhuman or Degrading Treatment or Punishment",
+      "article": "Article 36",
+      "answer_quote": "Refrain from any action or activity incompatible with the impartial and international nature of their duties"
+    },
+    {
+      "id": "g051",
+      "question": "Under the CEDAW Protocol, what protection is provided for people who complain to the Committee?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_003"
+      ],
+      "title": "CEDAW Protocol",
+      "article": "Article 11",
+      "answer_quote": "are not subjected to ill treatment or intimidation as a consequence of communicating with the Committee"
+    },
+    {
+      "id": "g052",
+      "question": "How does the Equal Remuneration Convention define 'remuneration'?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_142"
+      ],
+      "title": "Equal Remuneration Convention",
+      "article": "Article 1",
+      "answer_quote": "includes the ordinary, basic or minimum wage or salary and any additional emoluments whatsoever"
+    },
+    {
+      "id": "g053",
+      "question": "According to the Laws of War on Land, who has the authority to impose money contributions in occupied territory?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_099"
+      ],
+      "title": "The Laws of War on Land",
+      "article": "Article 58",
+      "answer_quote": "only on the order and responsibility of the general in chief, or of the superior civil authority"
+    },
+    {
+      "id": "g054",
+      "question": "What should special vocational training programs for indigenous peoples be based on, according to the Convention concerning Indigenous and Tribal Peoples?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_134"
+      ],
+      "title": "Convention concerning Indigenous and Tribal Peoples in Independent Countries",
+      "article": "Article 22",
+      "answer_quote": "based on the economic environment, social and cultural conditions and practical needs of the peoples concerned"
+    },
+    {
+      "id": "g055",
+      "question": "What types of assistance are State Parties encouraged to provide for victims of child soldiers, per the Optional Protocol on children in armed conflicts?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_055"
+      ],
+      "title": "Optional Protocol to the Convention on the Rights of the Child on the involvement of children in armed conflicts",
+      "article": "Article 7",
+      "answer_quote": "rehabilitation and social reintegration of persons who are victims of acts contrary to this Protocol"
+    },
+    {
+      "id": "g056",
+      "question": "According to the Optional Protocol to the ICCPR, can the Committee accept a complaint from an individual against a country that has signed the main Covenant but has not signed this specific Protocol?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_032"
+      ],
+      "title": "Optional Protocol to the International Covenant on Civil and Political Rights",
+      "article": "Article I",
+      "answer_quote": "No communication shall be received by the Committee if it concerns a State Party to the Covenant which is not a Party to the present Protocol."
+    },
+    {
+      "id": "g057",
+      "question": "Under Article 8 of the Convention on the Rights of Persons with Disabilities, what specific action are states required to take regarding media organizations?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_080"
+      ],
+      "title": "International Convention on the Protection and Promotion of the Rights and Dignity of Persons with Disabilities",
+      "article": "Article 8",
+      "answer_quote": "Encouraging all organs of the media to portray persons with disabilities in a manner consistent with the purpose of the present Convention"
+    },
+    {
+      "id": "g058",
+      "question": "In the First Optional Protocol to the CRPD, what is the main reason the Committee might ask a government to take immediate interim measures?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_081"
+      ],
+      "title": "First Optional Protocol to the International Convention on the Protection and Promotion of the Rights and Dignity of Persons with Disabilities",
+      "article": "Article 4",
+      "answer_quote": "to avoid possible irreparable damage to the victim or victims of the alleged violation"
+    },
+    {
+      "id": "g059",
+      "question": "According to the Declaration on Territorial Asylum, what should other countries or the UN do if a state is struggling to continue granting asylum?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_058"
+      ],
+      "title": "Declaration on Territorial Asylum",
+      "article": "Article 2",
+      "answer_quote": "consider, in a spirit of international solidarity, appropriate measures to lighten the burden on that State"
+    },
+    {
+      "id": "g060",
+      "question": "If two countries that signed the Convention against Torture do not have a separate extradition treaty, what can the Convention serve as for extradition purposes?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_060"
+      ],
+      "title": "Convention against Torture and Other Cruel Inhuman or Degrading Treatment or Punishment",
+      "article": "Article 8",
+      "answer_quote": "it may consider this Convention as the legal basis for extradition in respect of such offences"
+    },
+    {
+      "id": "g061",
+      "question": "Under the Protocol on Incendiary Weapons, what kinds of munitions are excluded from the definition of an incendiary weapon if they primarily have penetration or blast effects?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_126"
+      ],
+      "title": "Protocol on Prohibitions or Restrictions on the Use of Incendiary Weapons",
+      "article": "Article 1",
+      "answer_quote": "Munitions designed to combine penetration, blast or fragmentation effects with an additional incendiary effect"
+    },
+    {
+      "id": "g062",
+      "question": "According to the Optional Protocol on the Sale of Children, what must a state do if it refuses to extradite someone based on their nationality?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_027"
+      ],
+      "title": "Optional Protocol to the Convention on the Rights of the Child on the sale of children child prostitution and child pornography",
+      "article": "Article 5",
+      "answer_quote": "take suitable measures to submit the case to its competent authorities for the purpose of prosecution"
+    },
+    {
+      "id": "g063",
+      "question": "What is the role of protecting Powers in resolving disputes between belligerents under the Geneva Convention for POWs?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_109"
+      ],
+      "title": "Convention relative to the Treatment of Prisoners of War",
+      "article": "Article 87",
+      "answer_quote": "lend their good offices with the object of settling the dispute"
+    },
+    {
+      "id": "g064",
+      "question": "In the Rome Statute, what must the Prosecutor do if they decide there isn't a reasonable basis to investigate a situation?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_013"
+      ],
+      "title": "Rome Statute of the International Criminal Court",
+      "article": "Article 15",
+      "answer_quote": "he or she shall inform those who provided the information"
+    },
+    {
+      "id": "g065",
+      "question": "What financial benefits do hospital ships receive in the ports of contracting parties during wartime according to the Convention on Hospital Ships?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_102"
+      ],
+      "title": "Convention for the Exemption of Hospital Ships in Time of War from The Payment of all Dues",
+      "article": "Article 1",
+      "answer_quote": "exempted, in time of war, from all dues and taxes imposed on vessels"
+    },
+    {
+      "id": "g066",
+      "question": "Under the International Convention for the Suppression of the Financing of Terrorism, who must the prosecuting country tell about the final outcome of the case?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_023"
+      ],
+      "title": "International Convention for the Suppression of the Financing of Terrorism",
+      "article": "Article 19",
+      "answer_quote": "communicate the final outcome of the proceedings to the Secretary-General of the United Nations"
+    },
+    {
+      "id": "g067",
+      "question": "According to the Convention on the Reduction of Statelessness, how is a foundling found in a country's territory presumed to be born?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_085"
+      ],
+      "title": "Convention on the Reduction of Statelessness",
+      "article": "Article 2",
+      "answer_quote": "considered to have been born within that territory of parents possessing the nationality of that State"
+    },
+    {
+      "id": "g068",
+      "question": "If countries can't agree on how to interpret the Convention on Consent to Marriage, where can the dispute be sent for a decision?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_007"
+      ],
+      "title": "Convention on Consent to Marriage Minimum Age for Marriage and Registration of Marriages",
+      "article": "Article 8",
+      "answer_quote": "referred to the International Court of Justice for decision"
+    },
+    {
+      "id": "g069",
+      "question": "What does the Supplementary Convention on the Abolition of Slavery say about the act of transporting slaves between countries?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_044"
+      ],
+      "title": "Supplementary Convention on the Abolition of Slavery",
+      "article": "Article 3",
+      "answer_quote": "shall be a criminal offence under the laws of the States Parties"
+    },
+    {
+      "id": "g070",
+      "question": "Under the Declaration on the Protection of All Persons from Enforced Disappearances, when is a state prohibited from extraditing someone?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_064"
+      ],
+      "title": "Declaration on the Protection of All Persons from Enforced Disappearances",
+      "article": "Article 8",
+      "answer_quote": "where there are substantial grounds to believe that he would be in danger of enforced disappearance"
+    },
+    {
+      "id": "g071",
+      "question": "According to Article 15 of the International Convention on the Elimination of All Forms of Racial Discrimination, what kind of information is the Committee allowed to request from the UN Secretary-General regarding non-self-governing territories?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_067"
+      ],
+      "title": "International Convention on the Elimination of All Forms of Racial Discrimination",
+      "article": "Article 15",
+      "answer_quote": "all information relevant to the objectives of this Convention and available to him"
+    },
+    {
+      "id": "g072",
+      "question": "Under the Genocide Convention, which court must handle disputes between parties about the interpretation or application of the treaty, including state responsibility for genocide?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_015"
+      ],
+      "title": "Convention on the Prevention and Punishment of the Crime of Genocide",
+      "article": "Article 9",
+      "answer_quote": "International Court of Justice"
+    },
+    {
+      "id": "g073",
+      "question": "Does the Declaration on the Rights of Persons Belonging to National or Ethnic Minorities allow individuals to face penalties for choosing not to exercise their minority rights?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_070"
+      ],
+      "title": "Declaration on the Rights of Persons Belonging to National or Ethnic",
+      "article": "Article 3",
+      "answer_quote": "No disadvantage shall result for any person belonging to a minority as the consequence of the exercise or non-exercise"
+    },
+    {
+      "id": "g074",
+      "question": "What does Article 10 of the Declaration on the Right and Responsibility of Individuals, Groups and Organs state about people who refuse to participate in human rights violations?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_140"
+      ],
+      "title": "Declaration on the Right and Responsibility of Individuals Groups and Organs",
+      "article": "Article 10",
+      "answer_quote": "no one shall be subjected to punishment or adverse action of any kind for refusing to do so"
+    },
+    {
+      "id": "g075",
+      "question": "When setting minimum wages in developing countries, what specific economic factors should be considered according to Article 3 of the relevant ILO Convention?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_150"
+      ],
+      "title": "Convention concerning Minimum Wage Fixing with Special Reference to Developing Countries",
+      "article": "Article 3",
+      "answer_quote": "requirements of economic development, levels of productivity and the desirability of attaining and maintaining a high level of employment"
+    },
+    {
+      "id": "g076",
+      "question": "According to the Treaty for the Limitation and Reduction of Naval Armament, when is it okay for a warship to sink a merchant ship without first putting the crew and passengers in a safe place?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_110"
+      ],
+      "title": "Treaty for the Limitation and Reduction of Naval Armament",
+      "article": "Article 22",
+      "answer_quote": "persistent refusal to stop on being duly summoned, or of active resistance"
+    },
+    {
+      "id": "g077",
+      "question": "In the Labour Relations (Public Service) Convention, which languages are considered to have equal legal authority?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_139"
+      ],
+      "title": "Labour Relations (Public Service) Convention",
+      "article": "Article 17",
+      "answer_quote": "English and French versions of the text"
+    },
+    {
+      "id": "g078",
+      "question": "Under the Universal Declaration of Human Rights, can someone claim asylum if they are being prosecuted for a non-political crime?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_028"
+      ],
+      "title": "Universal Declaration of Human Rights",
+      "article": "Article 14",
+      "answer_quote": "may not be invoked in the case of prosecutions genuinely arising from non-political crimes"
+    },
+    {
+      "id": "g079",
+      "question": "Who does the prosecuting country have to tell about the final result of a mercenary case under the International Convention against Mercenaries?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_128"
+      ],
+      "title": "The International Convention against the Recruitment Use Financing and Training of Mercenaries",
+      "article": "Article 14",
+      "answer_quote": "communicate the final outcome of the proceedings to the Secretary-General of the United Nations"
+    },
+    {
+      "id": "g080",
+      "question": "If a country refuses to extradite someone suspected of enforced disappearance, what must they do with the case according to the International Convention for the Protection of All Persons from Enforced Disappearance?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_063"
+      ],
+      "title": "International Convention for the Protection of All Persons from Enforced Disappearance",
+      "article": "Article 11",
+      "answer_quote": "submit the case to its competent authorities for the purpose of prosecution"
+    },
+    {
+      "id": "g081",
+      "question": "According to the Discrimination (Employment and Occupation) Convention, are special measures for people with disabilities or family responsibilities considered illegal discrimination?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_144"
+      ],
+      "title": "Discrimination (Employment and Occupation) Convention",
+      "article": "Article 5",
+      "answer_quote": "shall not be deemed to be discrimination"
+    },
+    {
+      "id": "g082",
+      "question": "Does the International Covenant on Economic, Social and Cultural Rights override the responsibilities defined in the UN Charter?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_029"
+      ],
+      "title": "International Covenant on Economic Social and Cultural Rights",
+      "article": "Article 24",
+      "answer_quote": "Nothing in the present Covenant shall be interpreted as impairing the provisions of the Charter"
+    },
+    {
+      "id": "g083",
+      "question": "What does the UN Declaration on Human Rights Education and Training say about using art for human rights awareness?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_156"
+      ],
+      "title": "United Nations Declaration on Human Rights Education and Training",
+      "article": "Article 6",
+      "answer_quote": "The arts should be encouraged as a means of training and raising awareness"
+    },
+    {
+      "id": "g084",
+      "question": "What is the requirement for members regarding the review of employment measures under the Employment Policy Convention?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_145"
+      ],
+      "title": "Employment Policy Convention",
+      "article": "Article 2",
+      "answer_quote": "Decide on and keep under review, within the framework of a coordinated economic and social policy"
+    },
+    {
+      "id": "g085",
+      "question": "Under the Vienna Convention on Consular Relations, do honorary consular officers have to pay taxes on the salary they get from their home country?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_083"
+      ],
+      "title": "Vienna Convention on Consular Relations",
+      "article": "Article 66",
+      "answer_quote": "exempt from all dues and taxes on the remuneration and emoluments"
+    },
+    {
+      "id": "g086",
+      "question": "According to the Convention against Discrimination in Education, when is it okay to have separate schools for boys and girls without it being considered discrimination?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_154"
+      ],
+      "title": "Convention against Discrimination in Education",
+      "article": "Article 2",
+      "answer_quote": "offer equivalent access to education, provide a teaching staff with qualifications of the same standard"
+    },
+    {
+      "id": "g087",
+      "question": "What does the Declaration of the Principles of International Cultural Co-operation say nations should try to achieve regarding technical progress and moral advancement?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_075"
+      ],
+      "title": "Declaration of the Principles of International Cultural Co-operation",
+      "article": "Article 2",
+      "answer_quote": "establish a harmonious balance between technical progress and the intellectual and moral advancement"
+    },
+    {
+      "id": "g088",
+      "question": "Who are the specific groups that the Occupational Safety and Health Convention says must have their responsibilities defined in safety policy?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_147"
+      ],
+      "title": "Convention concerning Occupational Safety and Health Convention and the Working Environment",
+      "article": "Article 6",
+      "answer_quote": "public authorities, employers, workers and others"
+    },
+    {
+      "id": "g089",
+      "question": "Does the Biological Weapons Convention allow countries to help other states or groups acquire biological agents or weapons?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_120"
+      ],
+      "title": "Convention on the Prohibition of the Development Production and Stockpiling of Bacteriological (Biological) and Toxin Weapons",
+      "article": "Article III",
+      "answer_quote": "not in any way to assist, encourage, or induce any State, group of States"
+    },
+    {
+      "id": "g090",
+      "question": "According to the International Convention Against the Taking of Hostages, who is responsible for sending the final result of a hostage case trial to other states?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_034"
+      ],
+      "title": "International Convention Against the Taking of Hostages",
+      "article": "Article 7",
+      "answer_quote": "communicate the final outcome of the proceedings to the Secretary-General of the United Nations"
+    },
+    {
+      "id": "g091",
+      "question": "Under the Declaration concerning the Laws of Naval War, what condition must a neutral vessel meet to enter and leave a blockaded area during distress?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_101"
+      ],
+      "title": "Declaration concerning the Laws of Naval War",
+      "article": "Article 7",
+      "answer_quote": "provided that she has neither discharged nor shipped any cargo there"
+    },
+    {
+      "id": "g092",
+      "question": "What does the Convention concerning Forced or Compulsory Labour require regarding how workers are informed about labor regulations?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_141"
+      ],
+      "title": "Convention concerning Forced or Compulsory Labour",
+      "article": "Article 24",
+      "answer_quote": "ensure that the regulations are brought to the knowledge of persons from whom such labour is exacted"
+    },
+    {
+      "id": "g093",
+      "question": "In the Geneva Convention for the Amelioration of the Condition of the Wounded and Sick, are medical personnel captured by the enemy considered prisoners of war?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_108"
+      ],
+      "title": "Convention for the Amelioration of the Condition of the Wounded and Sick in Armies in the Field",
+      "article": "Article 9",
+      "answer_quote": "If they fall into the hands of the enemy they shall not be treated as prisoners of war"
+    },
+    {
+      "id": "g094",
+      "question": "According to the Geneva Convention relative to the Protection of Civilian Persons in Time of War, what principle must courts follow when determining penalties for offenses?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_092"
+      ],
+      "title": "Geneva Convention relative to the Protection of Civilian Persons in Time of War",
+      "article": "Article 67",
+      "answer_quote": "the principle that the penalty shall be proportioned to the offence"
+    },
+    {
+      "id": "g095",
+      "question": "Under the Tokyo Convention, what specific action involving false information is considered an offense against civil aviation safety?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_039"
+      ],
+      "title": "Convention for the Suppression of Unlawful Acts against the Safety of Civil Aviation",
+      "article": "Article 1",
+      "answer_quote": "communicates information which he knows to be false, thereby endangering the safety of an aircraft in flight"
+    },
+    {
+      "id": "g096",
+      "question": "How does the Hague Convention define when an aircraft is considered to be in flight?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_037"
+      ],
+      "title": "Convention for the Suppression of Unlawful Seizure of Aircraft",
+      "article": "Article 3",
+      "answer_quote": "from the moment when all its external doors are closed following embarkation until the moment when any such door is opened"
+    },
+    {
+      "id": "g097",
+      "question": "According to the Collective Bargaining Convention, is it allowed for collective bargaining to happen within conciliation or arbitration systems?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_146"
+      ],
+      "title": "Convention concerning the Promotion of Collective Bargaining",
+      "article": "Article 6",
+      "answer_quote": "do not preclude the operation of industrial relations systems in which collective bargaining takes place within the framework of conciliation and/or arbitration"
+    },
+    {
+      "id": "g098",
+      "question": "What kind of arrangements does the Aarhus Convention require the Meeting of the Parties to establish for reviewing compliance?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_160"
+      ],
+      "title": "Convention on Access to Information Public Participation in Decision-Making and Access to Justice",
+      "article": "Article 15",
+      "answer_quote": "optional arrangements of a non-confrontational, non-judicial and consultative nature for reviewing compliance with the provisions of this Convention"
+    },
+    {
+      "id": "g099",
+      "question": "What is the definition of violence against women in the UN Declaration on the Elimination of Violence against Women?",
+      "type": "generated",
+      "doc_ids": [
+        "doc_006"
+      ],
+      "title": "Declaration on the Elimination of Violence against Women",
+      "article": "Article 1",
+      "answer_quote": "any act of gender-based violence that results in, or is likely to result in, physical, sexual or psychological harm"
+    },
+    {
+      "id": "o001",
+      "question": "What is the minimum wage in Germany in 2025?",
+      "type": "out-of-scope",
+      "doc_ids": [],
+      "title": null,
+      "article": null,
+      "answer_quote": null
+    },
+    {
+      "id": "o002",
+      "question": "How do I bake sourdough bread?",
+      "type": "out-of-scope",
+      "doc_ids": [],
+      "title": null,
+      "article": null,
+      "answer_quote": null
+    },
+    {
+      "id": "o003",
+      "question": "What penalty does the Rome Statute set for tax evasion?",
+      "type": "out-of-scope",
+      "doc_ids": [],
+      "title": null,
+      "article": null,
+      "answer_quote": null
+    },
+    {
+      "id": "o004",
+      "question": "Who won the FIFA World Cup in 2022?",
+      "type": "out-of-scope",
+      "doc_ids": [],
+      "title": null,
+      "article": null,
+      "answer_quote": null
+    },
+    {
+      "id": "o005",
+      "question": "How many vacation days do employees get by law in France?",
+      "type": "out-of-scope",
+      "doc_ids": [],
+      "title": null,
+      "article": null,
+      "answer_quote": null
+    },
+    {
+      "id": "o006",
+      "question": "What is the speed limit on motorways in Italy?",
+      "type": "out-of-scope",
+      "doc_ids": [],
+      "title": null,
+      "article": null,
+      "answer_quote": null
+    },
+    {
+      "id": "o007",
+      "question": "How do I apply for a US tourist visa?",
+      "type": "out-of-scope",
+      "doc_ids": [],
+      "title": null,
+      "article": null,
+      "answer_quote": null
+    },
+    {
+      "id": "o008",
+      "question": "What is the capital gains tax rate in the United Kingdom?",
+      "type": "out-of-scope",
+      "doc_ids": [],
+      "title": null,
+      "article": null,
+      "answer_quote": null
+    },
+    {
+      "id": "o009",
+      "question": "Which programming language is best for beginners?",
+      "type": "out-of-scope",
+      "doc_ids": [],
+      "title": null,
+      "article": null,
+      "answer_quote": null
+    },
+    {
+      "id": "o010",
+      "question": "What are the side effects of ibuprofen?",
+      "type": "out-of-scope",
+      "doc_ids": [],
+      "title": null,
+      "article": null,
+      "answer_quote": null
+    },
+    {
+      "id": "o011",
+      "question": "How much does it cost to register a company in Dubai?",
+      "type": "out-of-scope",
+      "doc_ids": [],
+      "title": null,
+      "article": null,
+      "answer_quote": null
+    },
+    {
+      "id": "o012",
+      "question": "What does the GDPR say about cookie banners?",
+      "type": "out-of-scope",
+      "doc_ids": [],
+      "title": null,
+      "article": null,
+      "answer_quote": null
+    },
+    {
+      "id": "o013",
+      "question": "When is the next election in Brazil?",
+      "type": "out-of-scope",
+      "doc_ids": [],
+      "title": null,
+      "article": null,
+      "answer_quote": null
+    },
+    {
+      "id": "o014",
+      "question": "How do I file for divorce in Canada?",
+      "type": "out-of-scope",
+      "doc_ids": [],
+      "title": null,
+      "article": null,
+      "answer_quote": null
+    },
+    {
+      "id": "o015",
+      "question": "What is the boiling point of water at high altitude?",
+      "type": "out-of-scope",
+      "doc_ids": [],
+      "title": null,
+      "article": null,
+      "answer_quote": null
+    }
+  ]
+}

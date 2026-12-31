@@ -1,0 +1,1605 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "results": [
+    {
+      "id": "q01",
+      "type": "article",
+      "question": "Does the Universal Declaration of Human Rights say anything about torture?",
+      "expected_title": "Universal Declaration of Human Rights",
+      "expected_article": "Article 5",
+      "answer_quote": "No one shall be subjected to torture or to cruel, inhuman or degrading treatment or punishment",
+      "right_doc_given": true,
+      "article_mentioned": true,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "Yes. Article 5 of the Universal Declaration of Human Rights states that “No one shall be subjected to torture or to cruel, inhuman or degrading treatment or punishment” [2].",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_061",
+          "title": "Declaration on the Protection of All Persons from Being Subjected to Torture",
+          "article": "Article 2",
+          "url": "http://hrlibrary.umn.edu/instree/h1dpast.htm"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_028",
+          "title": "Universal Declaration of Human Rights",
+          "article": "Article 5",
+          "url": "http://hrlibrary.umn.edu/instree/b1udhr.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_061",
+          "title": "Declaration on the Protection of All Persons from Being Subjected to Torture",
+          "article": "Article 12",
+          "url": "http://hrlibrary.umn.edu/instree/h1dpast.htm"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_061",
+          "title": "Declaration on the Protection of All Persons from Being Subjected to Torture",
+          "article": "Article 1",
+          "url": "http://hrlibrary.umn.edu/instree/h1dpast.htm"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_060",
+          "title": "Convention against Torture and Other Cruel Inhuman or Degrading Treatment or Punishment",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/h2catoc.htm"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "article",
+      "question": "Can someone under 18 be sentenced to death under the ICCPR?",
+      "expected_title": "International Covenant on Civil and Political Rights",
+      "expected_article": "Article 6",
+      "answer_quote": "Sentence of death shall not be imposed for crimes committed by persons below eighteen years of age",
+      "right_doc_given": true,
+      "article_mentioned": true,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "No. Article 6 of the International Covenant on Civil and Political Rights states that “Sentence of death shall not be imposed for crimes committed by persons below eighteen years of age”[1].",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_031",
+          "title": "International Covenant on Civil and Political Rights",
+          "article": "Article 6",
+          "url": "http://hrlibrary.umn.edu/instree/b3ccpr.htm"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_031",
+          "title": "International Covenant on Civil and Political Rights",
+          "article": "Article 15",
+          "url": "http://hrlibrary.umn.edu/instree/b3ccpr.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_031",
+          "title": "International Covenant on Civil and Political Rights",
+          "article": "Article 14",
+          "url": "http://hrlibrary.umn.edu/instree/b3ccpr.htm"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_031",
+          "title": "International Covenant on Civil and Political Rights",
+          "article": "Article 10",
+          "url": "http://hrlibrary.umn.edu/instree/b3ccpr.htm"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_013",
+          "title": "Rome Statute of the International Criminal Court",
+          "article": "Article 26",
+          "url": "http://hrlibrary.umn.edu/instree/Rome_Statute_ICC/romestatute.html"
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "article",
+      "question": "Who is considered a refugee under the 1951 Refugee Convention?",
+      "expected_title": "Convention relating to the Status of Refugees",
+      "expected_article": "Article 1",
+      "answer_quote": "well-founded fear of being persecuted",
+      "right_doc_given": true,
+      "article_mentioned": false,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "Under the 1951 Convention, a “refugee” is any person who:\n\n* **Has already been recognised as a refugee** under the earlier 1926, 1928, 1933, 1938, 1939 arrangements or the International Refugee Organization’s Constitution, **or**  \n* **Because of events occurring before 1 January 1951** has a well‑founded fear of persecution for **race, religion, nationality, membership of a particular social group or political opinion**, and is **outside the country of his nationality** (or, if stateless, outside his former habitual residence) and is **unable or unwilling to avail himself of that country’s protection**[2].",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_056",
+          "title": "Convention relating to the Status of Refugees",
+          "article": "Article 1",
+          "url": "http://hrlibrary.umn.edu/instree/v1crs.htm"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_056",
+          "title": "Convention relating to the Status of Refugees",
+          "article": "Article 1",
+          "url": "http://hrlibrary.umn.edu/instree/v1crs.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_056",
+          "title": "Convention relating to the Status of Refugees",
+          "article": "Article 1",
+          "url": "http://hrlibrary.umn.edu/instree/v1crs.htm"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_056",
+          "title": "Convention relating to the Status of Refugees",
+          "article": "Article 3",
+          "url": "http://hrlibrary.umn.edu/instree/v1crs.htm"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_056",
+          "title": "Convention relating to the Status of Refugees",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/v1crs.htm"
+        }
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "everyday",
+      "question": "Can a country send a refugee back to a place where their life would be in danger?",
+      "expected_title": "Convention relating to the Status of Refugees",
+      "expected_article": "Article 33",
+      "answer_quote": "No Contracting State shall expel or return",
+      "right_doc_given": true,
+      "article_mentioned": true,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "No.  Under the 1951 Refugee Convention a State may not expel or return (“refouler”) a refugee to a territory where his life or freedom would be threatened because of race, religion, nationality, membership of a particular social group or political opinion [1] Art. 33(1).  \n\nThe Declaration on Territorial Asylum repeats this rule, forbidding expulsion or compulsory return to any State where the person may be subjected to persecution [2] Art. 3(1).  \n\nBoth instruments allow an exception only in limited cases – e.g., where the refugee is a danger to national security or has been finally convicted of a particularly serious crime [1] Art. 33(2); or for “overriding reasons of national security” [2] Art. 3(2).  \n\nSo, as a general rule a country cannot send a refugee back to a place where his life would be in danger, except in the narrow security‑related exceptions provided.",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_056",
+          "title": "Convention relating to the Status of Refugees",
+          "article": "Article 33",
+          "url": "http://hrlibrary.umn.edu/instree/v1crs.htm"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_058",
+          "title": "Declaration on Territorial Asylum",
+          "article": "Article 3",
+          "url": "http://hrlibrary.umn.edu/instree/v4dta.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_091",
+          "title": "Geneva Convention relative to the Treatment of Prisoners of War",
+          "article": "Article 109",
+          "url": "http://hrlibrary.umn.edu/instree/y3gctpw.htm"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_091",
+          "title": "Geneva Convention relative to the Treatment of Prisoners of War",
+          "article": "Article 19",
+          "url": "http://hrlibrary.umn.edu/instree/y3gctpw.htm"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_059",
+          "title": "Guiding Principles on Internal Displacement",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/GuidingPrinciplesonInternalDisplacement.htm"
+        }
+      ]
+    },
+    {
+      "id": "q05",
+      "type": "article",
+      "question": "How does the Convention on the Rights of the Child define a child?",
+      "expected_title": "Convention on the Rights of the Child",
+      "expected_article": "Article 1",
+      "answer_quote": "every human being below the age of eighteen years",
+      "right_doc_given": true,
+      "article_mentioned": false,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "The Convention on the Rights of the Child defines a child as “every human being below the age of eighteen years unless under the law applicable to the child, majority is attained earlier”[1].",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_053",
+          "title": "Convention on the Rights of the Child",
+          "article": "Article 1",
+          "url": "http://hrlibrary.umn.edu/instree/k2crc.htm"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_053",
+          "title": "Convention on the Rights of the Child",
+          "article": "Article 2",
+          "url": "http://hrlibrary.umn.edu/instree/k2crc.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_053",
+          "title": "Convention on the Rights of the Child",
+          "article": "Article 25",
+          "url": "http://hrlibrary.umn.edu/instree/k2crc.htm"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_053",
+          "title": "Convention on the Rights of the Child",
+          "article": "Article 42",
+          "url": "http://hrlibrary.umn.edu/instree/k2crc.htm"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_053",
+          "title": "Convention on the Rights of the Child",
+          "article": "Article 8",
+          "url": "http://hrlibrary.umn.edu/instree/k2crc.htm"
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "type": "article",
+      "question": "What acts count as genocide?",
+      "expected_title": "Convention on the Prevention and Punishment of the Crime of Genocide",
+      "expected_article": "Article 2",
+      "answer_quote": "with intent to destroy, in whole or in part, a national, ethnical, racial or religious group",
+      "right_doc_given": true,
+      "article_mentioned": false,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "Genocide is defined as any of the following acts committed with intent to destroy, in whole or in part, a national, ethnic, racial or religious group:\n\n* Killing members of the group;[1][2]  \n* Causing serious bodily or mental harm to members of the group;[1][2]  \n* Deliberately inflicting on the group conditions of life calculated to bring about its physical destruction in whole or in part;[1][2]  \n* Imposing measures intended to prevent births within the group;[1][2]  \n* Forcibly transferring children of the group to another group.[1][2]",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_013",
+          "title": "Rome Statute of the International Criminal Court",
+          "article": "Article 6",
+          "url": "http://hrlibrary.umn.edu/instree/Rome_Statute_ICC/romestatute.html"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_015",
+          "title": "Convention on the Prevention and Punishment of the Crime of Genocide",
+          "article": "Article 2",
+          "url": "http://hrlibrary.umn.edu/instree/x1cppcg.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_015",
+          "title": "Convention on the Prevention and Punishment of the Crime of Genocide",
+          "article": "Article 3",
+          "url": "http://hrlibrary.umn.edu/instree/x1cppcg.htm"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_017",
+          "title": "Statute of the International Tribunal for the Prosecution of Persons Responsible for Serious Violations of International Humanitarian Law",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/icty/statute.html"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_015",
+          "title": "Convention on the Prevention and Punishment of the Crime of Genocide",
+          "article": "Article 6",
+          "url": "http://hrlibrary.umn.edu/instree/x1cppcg.htm"
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "article",
+      "question": "How does the Convention against Torture define torture?",
+      "expected_title": "Convention against Torture and Other Cruel Inhuman or Degrading Treatment or Punishment",
+      "expected_article": "Article I",
+      "answer_quote": "severe pain or suffering, whether physical or mental",
+      "right_doc_given": true,
+      "article_mentioned": false,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "The Convention against Torture defines torture as **any act that intentionally inflicts severe physical or mental pain or suffering on a person for purposes such as obtaining information or a confession, punishing or intimidating the person or a third party, or for reasons of discrimination, when the pain or suffering is caused by, instigated by, or consented to by a public official or someone acting in an official capacity**. The definition expressly excludes pain or suffering that is **inherent in or incidental to lawful sanctions**[1].",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_060",
+          "title": "Convention against Torture and Other Cruel Inhuman or Degrading Treatment or Punishment",
+          "article": "Article I",
+          "url": "http://hrlibrary.umn.edu/instree/h2catoc.htm"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_061",
+          "title": "Declaration on the Protection of All Persons from Being Subjected to Torture",
+          "article": "Article 1",
+          "url": "http://hrlibrary.umn.edu/instree/h1dpast.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_060",
+          "title": "Convention against Torture and Other Cruel Inhuman or Degrading Treatment or Punishment",
+          "article": "Article 2",
+          "url": "http://hrlibrary.umn.edu/instree/h2catoc.htm"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_060",
+          "title": "Convention against Torture and Other Cruel Inhuman or Degrading Treatment or Punishment",
+          "article": "Article 4",
+          "url": "http://hrlibrary.umn.edu/instree/h2catoc.htm"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_060",
+          "title": "Convention against Torture and Other Cruel Inhuman or Degrading Treatment or Punishment",
+          "article": "Article 25",
+          "url": "http://hrlibrary.umn.edu/instree/h2catoc.htm"
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "everyday",
+      "question": "Under the Convention against Torture, can a government use a war or an emergency as an excuse to torture people?",
+      "expected_title": "Convention against Torture and Other Cruel Inhuman or Degrading Treatment or Punishment",
+      "expected_article": "Article 2",
+      "answer_quote": "No exceptional circumstances whatsoever",
+      "right_doc_given": true,
+      "article_mentioned": true,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "No. Under the Convention against Torture, a state may not invoke war, a threat of war, internal instability or any public emergency as a justification for torture[1] (Article 2).",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_060",
+          "title": "Convention against Torture and Other Cruel Inhuman or Degrading Treatment or Punishment",
+          "article": "Article 2",
+          "url": "http://hrlibrary.umn.edu/instree/h2catoc.htm"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_061",
+          "title": "Declaration on the Protection of All Persons from Being Subjected to Torture",
+          "article": "Article 3",
+          "url": "http://hrlibrary.umn.edu/instree/h1dpast.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_091",
+          "title": "Geneva Convention relative to the Treatment of Prisoners of War",
+          "article": "Article 99",
+          "url": "http://hrlibrary.umn.edu/instree/y3gctpw.htm"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_060",
+          "title": "Convention against Torture and Other Cruel Inhuman or Degrading Treatment or Punishment",
+          "article": "Article I",
+          "url": "http://hrlibrary.umn.edu/instree/h2catoc.htm"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_060",
+          "title": "Convention against Torture and Other Cruel Inhuman or Degrading Treatment or Punishment",
+          "article": "Article 10",
+          "url": "http://hrlibrary.umn.edu/instree/h2catoc.htm"
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "article",
+      "question": "Which crimes can the International Criminal Court judge?",
+      "expected_title": "Rome Statute of the International Criminal Court",
+      "expected_article": "Article 5",
+      "answer_quote": "The jurisdiction of the Court shall be limited to the most serious crimes",
+      "right_doc_given": true,
+      "article_mentioned": true,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "The International Criminal Court may exercise jurisdiction over the four “core” crimes listed in Article 5 of the Rome Statute:\n\n* **Genocide**  \n* **Crimes against humanity**  \n* **War crimes**  \n* **The crime of aggression** (once a definition and jurisdictional conditions are adopted in accordance with Articles 121 and 123)[2] (Article 5).",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_020",
+          "title": "Basic Principles and Guidelines on the Right to a Remedy and Reparation for Victims of Gross Violations",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/res2005-35.html"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_013",
+          "title": "Rome Statute of the International Criminal Court",
+          "article": "Article 5",
+          "url": "http://hrlibrary.umn.edu/instree/Rome_Statute_ICC/romestatute.html"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_113",
+          "title": "Principles of International Law Recognized in the Charter of the Nuremberg Tribunal",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/1950a.htm"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_021",
+          "title": "International Criminal Court Elements of Crimes",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/iccelementsofcrimes.html"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_022",
+          "title": "International Criminal Court Rules of Procedure and Evidence",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/iccrulesofprocedure.html"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "everyday",
+      "question": "Can the International Criminal Court try a 16-year-old?",
+      "expected_title": "Rome Statute of the International Criminal Court",
+      "expected_article": "Article 26",
+      "answer_quote": "who was under the age of 18 at the time",
+      "right_doc_given": true,
+      "article_mentioned": true,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "No. Under Article 26 of the Rome Statute, the ICC has **no jurisdiction** over any person who was under 18 years old at the time the alleged crime was committed — so a 16‑year‑old cannot be tried before the Court [1].",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_013",
+          "title": "Rome Statute of the International Criminal Court",
+          "article": "Article 26",
+          "url": "http://hrlibrary.umn.edu/instree/Rome_Statute_ICC/romestatute.html"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_055",
+          "title": "Optional Protocol to the Convention on the Rights of the Child on the involvement of children in armed conflicts",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/childprotarmed.html"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_022",
+          "title": "International Criminal Court Rules of Procedure and Evidence",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/iccrulesofprocedure.html"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_053",
+          "title": "Convention on the Rights of the Child",
+          "article": "Article 38",
+          "url": "http://hrlibrary.umn.edu/instree/k2crc.htm"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_055",
+          "title": "Optional Protocol to the Convention on the Rights of the Child on the involvement of children in armed conflicts",
+          "article": "Article 2",
+          "url": "http://hrlibrary.umn.edu/instree/childprotarmed.html"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "type": "everyday",
+      "question": "Under the ILO Equal Remuneration Convention, must men and women be paid the same for work of equal value?",
+      "expected_title": "Equal Remuneration Convention",
+      "expected_article": "Article 2",
+      "answer_quote": "ensure the application to all workers of the principle of equal remuneration",
+      "right_doc_given": true,
+      "article_mentioned": true,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "Yes. The Convention requires that men and women receive equal remuneration for work of equal value — rates of pay must be established without discrimination based on sex[2] (Article 1). It obliges each Member to promote and ensure the application of this principle to all workers[1] (Article 2).",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_142",
+          "title": "Equal Remuneration Convention",
+          "article": "Article 2",
+          "url": "http://hrlibrary.umn.edu/instree/n1ilo100.htm"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_142",
+          "title": "Equal Remuneration Convention",
+          "article": "Article 1",
+          "url": "http://hrlibrary.umn.edu/instree/n1ilo100.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_142",
+          "title": "Equal Remuneration Convention",
+          "article": "Article 3",
+          "url": "http://hrlibrary.umn.edu/instree/n1ilo100.htm"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_142",
+          "title": "Equal Remuneration Convention",
+          "article": "Article 4",
+          "url": "http://hrlibrary.umn.edu/instree/n1ilo100.htm"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_142",
+          "title": "Equal Remuneration Convention",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/n1ilo100.htm"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "article",
+      "question": "What does CEDAW mean by discrimination against women?",
+      "expected_title": "CEDAW",
+      "expected_article": "Article I",
+      "answer_quote": "the term \"discrimination against women\" shall mean",
+      "right_doc_given": true,
+      "article_mentioned": false,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "CEDAW defines “discrimination against women” as **any distinction, exclusion or restriction made on the basis of sex that has the effect or purpose of impairing or nullifying the recognition, enjoyment or exercise by women—irrespective of their marital status—of human rights and fundamental freedoms on a basis of equality with men, in the political, economic, social, cultural, civil or any other field**[1].",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_002",
+          "title": "CEDAW",
+          "article": "Article I",
+          "url": "http://hrlibrary.umn.edu/instree/e1cedaw.htm"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_002",
+          "title": "CEDAW",
+          "article": "Article 11",
+          "url": "http://hrlibrary.umn.edu/instree/e1cedaw.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_002",
+          "title": "CEDAW",
+          "article": "Article 16",
+          "url": "http://hrlibrary.umn.edu/instree/e1cedaw.htm"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_002",
+          "title": "CEDAW",
+          "article": "Article 10",
+          "url": "http://hrlibrary.umn.edu/instree/e1cedaw.htm"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_002",
+          "title": "CEDAW",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/e1cedaw.htm"
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "type": "everyday",
+      "question": "Can armies send soldiers under 18 into combat under the Optional Protocol on children in armed conflict?",
+      "expected_title": "Optional Protocol to the Convention on the Rights of the Child on the involvement of children in armed conflicts",
+      "expected_article": "Article 1",
+      "answer_quote": "who have not attained the age of 18 years do not take a direct part in hostilities",
+      "right_doc_given": true,
+      "article_mentioned": true,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "No. Under the Optional Protocol on the involvement of children in armed conflict, persons who have not yet turned 18 may not take a direct part in hostilities.\n\n* **Article 1** obliges States Parties to ensure that members of their armed forces who are under 18 do not take a direct part in hostilities[2].  \n* **Article 2** requires that they not be compulsorily recruited into the armed forces[3].  \n* **Article 4** further bars non‑state armed groups from recruiting or using anyone under 18 in hostilities[1].\n\nWhile a State may allow voluntary recruitment of persons under 18 under strict safeguards (Article 3), those recruits still may not be deployed in combat. Therefore, armies cannot send soldiers under 18 into combat under the Protocol.",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_055",
+          "title": "Optional Protocol to the Convention on the Rights of the Child on the involvement of children in armed conflicts",
+          "article": "Article 4",
+          "url": "http://hrlibrary.umn.edu/instree/childprotarmed.html"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_055",
+          "title": "Optional Protocol to the Convention on the Rights of the Child on the involvement of children in armed conflicts",
+          "article": "Article 1",
+          "url": "http://hrlibrary.umn.edu/instree/childprotarmed.html"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_055",
+          "title": "Optional Protocol to the Convention on the Rights of the Child on the involvement of children in armed conflicts",
+          "article": "Article 2",
+          "url": "http://hrlibrary.umn.edu/instree/childprotarmed.html"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_055",
+          "title": "Optional Protocol to the Convention on the Rights of the Child on the involvement of children in armed conflicts",
+          "article": "Article 3",
+          "url": "http://hrlibrary.umn.edu/instree/childprotarmed.html"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_093",
+          "title": "Protocol Additional to the Geneva Conventions of 12 August 1949",
+          "article": "Article 77",
+          "url": "http://hrlibrary.umn.edu/instree/y5pagc.htm"
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "article",
+      "question": "How must prisoners of war be treated under the Third Geneva Convention?",
+      "expected_title": "Geneva Convention relative to the Treatment of Prisoners of War",
+      "expected_article": "Article 13",
+      "answer_quote": "Prisoners of war must at all times be humanely treated",
+      "right_doc_given": true,
+      "article_mentioned": true,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "Prisoners of war must be treated **humanely** at all times.  The Detaining Power may not subject them to violence, intimidation, insults, public curiosity, physical mutilation or any medical or scientific experiments that are not justified by genuine treatment in the prisoner’s interest, and reprisals against them are prohibited[1] (Article 13).  \n\nThey are entitled **always to respect for their persons and their honour**, must be treated with regard to their sex (women receiving treatment at least as favourable as men), and must retain the full civil capacity they had before capture; the Detaining Power may only limit the exercise of that capacity to what captivity requires[3] (Article 14).  \n\nPrisoners may **not renounce any of the rights** guaranteed by the Convention or by any special agreements that apply[2] (Article 7).  \n\nIn addition, they must be allowed to **send and receive correspondence** (at least two letters and four cards each month) and to receive information through the Central Prisoners of War Information Agency, ensuring communication with their home country[4] (Article 71)[5] (Article 123).",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_091",
+          "title": "Geneva Convention relative to the Treatment of Prisoners of War",
+          "article": "Article 13",
+          "url": "http://hrlibrary.umn.edu/instree/y3gctpw.htm"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_091",
+          "title": "Geneva Convention relative to the Treatment of Prisoners of War",
+          "article": "Article 7",
+          "url": "http://hrlibrary.umn.edu/instree/y3gctpw.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_091",
+          "title": "Geneva Convention relative to the Treatment of Prisoners of War",
+          "article": "Article 14",
+          "url": "http://hrlibrary.umn.edu/instree/y3gctpw.htm"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_091",
+          "title": "Geneva Convention relative to the Treatment of Prisoners of War",
+          "article": "Article 71",
+          "url": "http://hrlibrary.umn.edu/instree/y3gctpw.htm"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_091",
+          "title": "Geneva Convention relative to the Treatment of Prisoners of War",
+          "article": "Article 123",
+          "url": "http://hrlibrary.umn.edu/instree/y3gctpw.htm"
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "type": "old-style",
+      "question": "According to The Laws of War on Land, how must prisoners of war be treated?",
+      "expected_title": "The Laws of War on Land",
+      "expected_article": "Article 63",
+      "answer_quote": "They must be humanely treated.",
+      "right_doc_given": true,
+      "article_mentioned": false,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "Prisoners of war are the responsibility of the hostile **government**, not the individual captors, and must be treated humanely.  The capturing government must provide them with food, quarters and clothing on the same basis as its own troops, and their personal belongings (except arms, horses and military papers) remain their property[1][4].",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_016",
+          "title": "Convention with Respect to the Laws and Customs of War on Land",
+          "article": "Article 4",
+          "url": "http://hrlibrary.umn.edu/instree/hague-convention-1899.html"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_099",
+          "title": "The Laws of War on Land",
+          "article": "Article 23",
+          "url": "http://hrlibrary.umn.edu/instree/1880a.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_099",
+          "title": "The Laws of War on Land",
+          "article": "Article 75",
+          "url": "http://hrlibrary.umn.edu/instree/1880a.htm"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_016",
+          "title": "Convention with Respect to the Laws and Customs of War on Land",
+          "article": "Article 7",
+          "url": "http://hrlibrary.umn.edu/instree/hague-convention-1899.html"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_099",
+          "title": "The Laws of War on Land",
+          "article": "Article 61",
+          "url": "http://hrlibrary.umn.edu/instree/1880a.htm"
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "type": "article",
+      "question": "Is pillage allowed during war under the Hague Convention on the laws of war on land?",
+      "expected_title": "Convention with Respect to the Laws and Customs of War on Land",
+      "expected_article": "Article 47",
+      "answer_quote": "Pillage is formally prohibited.",
+      "right_doc_given": true,
+      "article_mentioned": true,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "No. The Hague Convention on the Laws and Customs of War on Land expressly forbids pillage. Article 28 states that “the pillage of a town or place… is prohibited” [1], and Article 47 reiterates that “Pillage is formally prohibited” [2]. The Laws of War on Land also makes pillage forbidden in Art. 32(a) [5].",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_016",
+          "title": "Convention with Respect to the Laws and Customs of War on Land",
+          "article": "Article 28",
+          "url": "http://hrlibrary.umn.edu/instree/hague-convention-1899.html"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_016",
+          "title": "Convention with Respect to the Laws and Customs of War on Land",
+          "article": "Article 47",
+          "url": "http://hrlibrary.umn.edu/instree/hague-convention-1899.html"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_016",
+          "title": "Convention with Respect to the Laws and Customs of War on Land",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/hague-convention-1899.html"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_016",
+          "title": "Convention with Respect to the Laws and Customs of War on Land",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/hague-convention-1899.html"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_099",
+          "title": "The Laws of War on Land",
+          "article": "Article 32",
+          "url": "http://hrlibrary.umn.edu/instree/1880a.htm"
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "type": "no-article",
+      "question": "Should men and women prisoners be kept in separate prisons?",
+      "expected_title": "Standard Minimum Rules for the Treatment of Prisoners",
+      "expected_article": null,
+      "answer_quote": "Men and women shall so far as possible be detained in separate institutions",
+      "right_doc_given": true,
+      "article_mentioned": null,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "Yes. The Standard Minimum Rules state that, as far as possible, men and women should be detained in separate institutions; if a prison houses both sexes, the women’s area must be entirely separate from the men’s [1].",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_049",
+          "title": "Standard Minimum Rules for the Treatment of Prisoners",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/g1smr.htm"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_049",
+          "title": "Standard Minimum Rules for the Treatment of Prisoners",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/g1smr.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_012",
+          "title": "United Nations Rules for the Treatment of Women Prisoners and Non-Custodial Measures for Women Offenders",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/res2010-16.html"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_049",
+          "title": "Standard Minimum Rules for the Treatment of Prisoners",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/g1smr.htm"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_049",
+          "title": "Standard Minimum Rules for the Treatment of Prisoners",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/g1smr.htm"
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "type": "no-article",
+      "question": "What do the Basic Principles for the Treatment of Prisoners say about dignity?",
+      "expected_title": "Basic Principles for the Treatment of Prisoners",
+      "expected_article": null,
+      "answer_quote": "All prisoners shall be treated with the respect due to their inherent dignity",
+      "right_doc_given": true,
+      "article_mentioned": null,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "The Principles state that **all prisoners must be treated with the respect due to their inherent dignity and value as human beings**[1].",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_050",
+          "title": "Basic Principles for the Treatment of Prisoners",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/g2bpt.htm"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_050",
+          "title": "Basic Principles for the Treatment of Prisoners",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/g2bpt.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_050",
+          "title": "Basic Principles for the Treatment of Prisoners",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/g2bpt.htm"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_050",
+          "title": "Basic Principles for the Treatment of Prisoners",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/g2bpt.htm"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_020",
+          "title": "Basic Principles and Guidelines on the Right to a Remedy and Reparation for Victims of Gross Violations",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/res2005-35.html"
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "type": "no-article",
+      "question": "Who are internally displaced persons?",
+      "expected_title": "Guiding Principles on Internal Displacement",
+      "expected_article": null,
+      "answer_quote": "internally displaced persons are persons or groups of persons who have been forced or obliged to flee",
+      "right_doc_given": true,
+      "article_mentioned": null,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "Internally displaced persons are “persons or groups of persons who have been forced or obliged to flee or to leave their homes or places of habitual residence, in particular as a result of or in order to avoid the effects of armed conflict, situations of generalized violence, violations of human rights or natural or human‑made disasters, and who have not crossed an internationally recognized State border”[3].",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_059",
+          "title": "Guiding Principles on Internal Displacement",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/GuidingPrinciplesonInternalDisplacement.htm"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_059",
+          "title": "Guiding Principles on Internal Displacement",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/GuidingPrinciplesonInternalDisplacement.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_059",
+          "title": "Guiding Principles on Internal Displacement",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/GuidingPrinciplesonInternalDisplacement.htm"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_059",
+          "title": "Guiding Principles on Internal Displacement",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/GuidingPrinciplesonInternalDisplacement.htm"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_059",
+          "title": "Guiding Principles on Internal Displacement",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/GuidingPrinciplesonInternalDisplacement.htm"
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "type": "article",
+      "question": "Is a treaty valid if it conflicts with a peremptory norm of international law?",
+      "expected_title": "Vienna Convention on the Law of Treaties",
+      "expected_article": "Article 53",
+      "answer_quote": "A treaty is void if, at the time of its conclusion, it conflicts with a peremptory norm",
+      "right_doc_given": true,
+      "article_mentioned": true,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "No. Under the Vienna Convention on the Law of Treaties a treaty that, at the time it is concluded, conflicts with a peremptory norm (jus cogens) is **void** and therefore not valid [3] Article 53.",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_024",
+          "title": "Vienna Convention on the Law of Treaties",
+          "article": "Article 71",
+          "url": "http://hrlibrary.umn.edu/instree/viennaconvention.html"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_024",
+          "title": "Vienna Convention on the Law of Treaties",
+          "article": "Article 64",
+          "url": "http://hrlibrary.umn.edu/instree/viennaconvention.html"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_024",
+          "title": "Vienna Convention on the Law of Treaties",
+          "article": "Article 53",
+          "url": "http://hrlibrary.umn.edu/instree/viennaconvention.html"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_024",
+          "title": "Vienna Convention on the Law of Treaties",
+          "article": "Article 48",
+          "url": "http://hrlibrary.umn.edu/instree/viennaconvention.html"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_024",
+          "title": "Vienna Convention on the Law of Treaties",
+          "article": "Article 46",
+          "url": "http://hrlibrary.umn.edu/instree/viennaconvention.html"
+        }
+      ]
+    },
+    {
+      "id": "q21",
+      "type": "everyday",
+      "question": "Do countries have to respect the treaties they sign?",
+      "expected_title": "Vienna Convention on the Law of Treaties",
+      "expected_article": "Article 26",
+      "answer_quote": "Every treaty in force is binding upon the parties to it and must be performed by them in good faith",
+      "right_doc_given": true,
+      "article_mentioned": false,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "Yes. Under international law a state’s signature (or accession) creates a binding obligation to respect the treaty, provided the treaty itself says that signature has that effect or the parties have agreed that it does. The Vienna Convention on the Law of Treaties explains that “the consent of a State to be bound by a treaty is expressed by the signature of its representative” when the treaty provides for that effect, when the negotiating states have agreed it, or when the state’s intention is clear from the representative’s full powers [2]. Likewise, non‑signatory states may become bound by “adhering” to an agreement through a formal notification, after which the treaty’s obligations apply to them [4]. Therefore, once a country signs (or accedes to) a treaty, it is required to respect its provisions.",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_111",
+          "title": "Treaty on the Protection of Artistic and Scientific Institutions and Historic Monuments",
+          "article": "Article 6",
+          "url": "http://hrlibrary.umn.edu/instree/1935a.htm"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_024",
+          "title": "Vienna Convention on the Law of Treaties",
+          "article": "Article 12",
+          "url": "http://hrlibrary.umn.edu/instree/viennaconvention.html"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_026",
+          "title": "International Agreement for the Suppression of the White Slave Traffic",
+          "article": "Article 1",
+          "url": "http://hrlibrary.umn.edu/instree/whiteslavetraffic1904.html"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_026",
+          "title": "International Agreement for the Suppression of the White Slave Traffic",
+          "article": "Article 7",
+          "url": "http://hrlibrary.umn.edu/instree/whiteslavetraffic1904.html"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_008",
+          "title": "Convention on the Nationality of Married Women",
+          "article": "Article 4",
+          "url": "http://hrlibrary.umn.edu/instree/marriage-convention.html"
+        }
+      ]
+    },
+    {
+      "id": "q22",
+      "type": "everyday",
+      "question": "If a foreigner is arrested, must the police tell them they can contact their consulate?",
+      "expected_title": "Vienna Convention on Consular Relations",
+      "expected_article": "Article 36",
+      "answer_quote": "shall inform the person concerned without delay of his rights",
+      "right_doc_given": true,
+      "article_mentioned": true,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "Yes. When a foreign national is arrested the authorities must promptly inform him of the right to communicate with his consular post. Article 36 of the Vienna Convention on Consular Relations requires the competent authorities “to inform the person concerned without delay of his rights” to contact the consular post [1]. The Body of Principles for the Protection of All Persons under Any Form of Detention or Imprisonment likewise states that a foreign detainee “shall also be promptly informed of his right to communicate … with a consular post” [2]. The International Convention on the Protection of the Rights of All Migrant Workers likewise obliges the person “to be informed without delay of … the right to communicate with … consular or diplomatic authorities” [5].",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_083",
+          "title": "Vienna Convention on Consular Relations",
+          "article": "Article 36",
+          "url": "http://hrlibrary.umn.edu/instree/vienna-consularrelations.html"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_051",
+          "title": "Body of Principles for the Protection of All Persons under Any Form of Detention or Imprisonment",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/g3bpppdi.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_083",
+          "title": "Vienna Convention on Consular Relations",
+          "article": "Article 22",
+          "url": "http://hrlibrary.umn.edu/instree/vienna-consularrelations.html"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_083",
+          "title": "Vienna Convention on Consular Relations",
+          "article": "Article 41",
+          "url": "http://hrlibrary.umn.edu/instree/vienna-consularrelations.html"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_149",
+          "title": "International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families",
+          "article": "Article 16",
+          "url": "http://hrlibrary.umn.edu/instree/n8icprmw.htm"
+        }
+      ]
+    },
+    {
+      "id": "q23",
+      "type": "article",
+      "question": "Can UN member states threaten or use force against other countries?",
+      "expected_title": "UN Charter",
+      "expected_article": "Article 2",
+      "answer_quote": "refrain in their international relations from the threat or use of force",
+      "right_doc_given": true,
+      "article_mentioned": false,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "No.  The documents state that every State must refrain in its international relations from the threat or use of force against the sovereignty, territorial integrity or political independence of any State, or in any manner inconsistent with the purposes of the United Nations[1].",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_122",
+          "title": "Convention on Prohibitions or Restrictions on the Use of Certain Conventional Weapons",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/1980b.htm"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_001",
+          "title": "UN Charter",
+          "article": "Article 53",
+          "url": "http://hrlibrary.umn.edu/instree/auncharter.html"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_001",
+          "title": "UN Charter",
+          "article": "Article 50",
+          "url": "http://hrlibrary.umn.edu/instree/auncharter.html"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_001",
+          "title": "UN Charter",
+          "article": "Article 41",
+          "url": "http://hrlibrary.umn.edu/instree/auncharter.html"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_035",
+          "title": "International Convention for the Suppression of Terrorist Bombing",
+          "article": "Article 19",
+          "url": "http://hrlibrary.umn.edu/instree/terroristbombing.html"
+        }
+      ]
+    },
+    {
+      "id": "q24",
+      "type": "article",
+      "question": "Does the UN Charter allow self-defence?",
+      "expected_title": "UN Charter",
+      "expected_article": "Article 51",
+      "answer_quote": "inherent right of individual or collective self-defense",
+      "right_doc_given": true,
+      "article_mentioned": true,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "Yes. Article 51 of the United Nations Charter expressly recognizes “the inherent right of individual or collective self‑defence if an armed attack occurs against a Member of the United Nations” and sets out the related reporting and Security‑Council oversight requirements[1].",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_001",
+          "title": "UN Charter",
+          "article": "Article 51",
+          "url": "http://hrlibrary.umn.edu/instree/auncharter.html"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_035",
+          "title": "International Convention for the Suppression of Terrorist Bombing",
+          "article": "Article 19",
+          "url": "http://hrlibrary.umn.edu/instree/terroristbombing.html"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_034",
+          "title": "International Convention Against the Taking of Hostages",
+          "article": "Article 12",
+          "url": "http://hrlibrary.umn.edu/instree/takinghostages.html"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_130",
+          "title": "Protocol against the Illicit Manufacturing of and Trafficking in Firearms Their Parts",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/illicitfirearms.html"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_001",
+          "title": "UN Charter",
+          "article": "Article 14",
+          "url": "http://hrlibrary.umn.edu/instree/auncharter.html"
+        }
+      ]
+    },
+    {
+      "id": "q25",
+      "type": "article",
+      "question": "Does the ICESCR protect the right to work?",
+      "expected_title": "International Covenant on Economic Social and Cultural Rights",
+      "expected_article": "Article 6",
+      "answer_quote": "recognize the right to work",
+      "right_doc_given": true,
+      "article_mentioned": true,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "Yes. Article 6 of the International Covenant on Economic, Social and Cultural Rights recognizes the right to work, stating that everyone has the opportunity to gain a living by work of his own choosing and that States must take steps to safeguard this right[1].",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_029",
+          "title": "International Covenant on Economic Social and Cultural Rights",
+          "article": "Article 6",
+          "url": "http://hrlibrary.umn.edu/instree/b2esc.htm"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_029",
+          "title": "International Covenant on Economic Social and Cultural Rights",
+          "article": "Article 8",
+          "url": "http://hrlibrary.umn.edu/instree/b2esc.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_029",
+          "title": "International Covenant on Economic Social and Cultural Rights",
+          "article": "Article 9",
+          "url": "http://hrlibrary.umn.edu/instree/b2esc.htm"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_029",
+          "title": "International Covenant on Economic Social and Cultural Rights",
+          "article": "Article 7",
+          "url": "http://hrlibrary.umn.edu/instree/b2esc.htm"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_029",
+          "title": "International Covenant on Economic Social and Cultural Rights",
+          "article": "Article 3",
+          "url": "http://hrlibrary.umn.edu/instree/b2esc.htm"
+        }
+      ]
+    },
+    {
+      "id": "q26",
+      "type": "everyday",
+      "question": "Can indigenous peoples be moved from their lands without their agreement?",
+      "expected_title": "Declaration on the Rights of Indigenous Peoples",
+      "expected_article": "Article 10",
+      "answer_quote": "No relocation shall take place without the free, prior and informed consent",
+      "right_doc_given": true,
+      "article_mentioned": true,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "Indigenous peoples may not be removed from their lands except in very limited, exceptional cases. Article 10 of the Declaration on the Rights of Indigenous Peoples says that “no relocation shall take place without the free, prior and informed consent” of the peoples concerned [1]. Similarly, Article 16 of the Convention concerning Indigenous and Tribal Peoples in Independent Countries states that “the peoples concerned shall not be removed from the lands which they occupy” and that relocation may occur “only with their free and informed consent”; if consent cannot be obtained, relocation is allowed only after “appropriate procedures … providing the opportunity for effective representation” [2].  \n\nSo, in normal circumstances indigenous peoples cannot be moved without their agreement; only in exceptional situations may relocation proceed without consent, and then only after strict procedural safeguards.",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_135",
+          "title": "Declaration on the Rights of Indigenous Peoples",
+          "article": "Article 10",
+          "url": "http://hrlibrary.umn.edu/instree/declaration.html"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_134",
+          "title": "Convention concerning Indigenous and Tribal Peoples in Independent Countries",
+          "article": "Article 16",
+          "url": "http://hrlibrary.umn.edu/instree/r1citp.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_135",
+          "title": "Declaration on the Rights of Indigenous Peoples",
+          "article": "Article 28",
+          "url": "http://hrlibrary.umn.edu/instree/declaration.html"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_135",
+          "title": "Declaration on the Rights of Indigenous Peoples",
+          "article": "Article 26",
+          "url": "http://hrlibrary.umn.edu/instree/declaration.html"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_135",
+          "title": "Declaration on the Rights of Indigenous Peoples",
+          "article": "Article 29",
+          "url": "http://hrlibrary.umn.edu/instree/declaration.html"
+        }
+      ]
+    },
+    {
+      "id": "q27",
+      "type": "article",
+      "question": "How does the ICERD define racial discrimination?",
+      "expected_title": "International Convention on the Elimination of All Forms of Racial Discrimination",
+      "expected_article": "Article I",
+      "answer_quote": "the term \"racial discrimination\" shall mean",
+      "right_doc_given": true,
+      "article_mentioned": false,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "The Convention defines “racial discrimination” as **any distinction, exclusion, restriction or preference based on race, colour, descent, or national or ethnic origin that has the purpose or effect of nullifying or impairing the equal recognition, enjoyment or exercise of human rights and fundamental freedoms in any field of public life**[2].",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_067",
+          "title": "International Convention on the Elimination of All Forms of Racial Discrimination",
+          "article": "Article 2",
+          "url": "http://hrlibrary.umn.edu/instree/d1cerd.htm"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_067",
+          "title": "International Convention on the Elimination of All Forms of Racial Discrimination",
+          "article": "Article I",
+          "url": "http://hrlibrary.umn.edu/instree/d1cerd.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_067",
+          "title": "International Convention on the Elimination of All Forms of Racial Discrimination",
+          "article": "Article 3",
+          "url": "http://hrlibrary.umn.edu/instree/d1cerd.htm"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_067",
+          "title": "International Convention on the Elimination of All Forms of Racial Discrimination",
+          "article": "Article 6",
+          "url": "http://hrlibrary.umn.edu/instree/d1cerd.htm"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_067",
+          "title": "International Convention on the Elimination of All Forms of Racial Discrimination",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/d1cerd.htm"
+        }
+      ]
+    },
+    {
+      "id": "q28",
+      "type": "article",
+      "question": "How is slavery defined in the 1926 Slavery Convention?",
+      "expected_title": "Slavery Servitude Forced Labour and Similar Institutions and Practices Convention",
+      "expected_article": "Article I",
+      "answer_quote": "Slavery is the status or condition of a person over whom any or all of the powers attaching to the right of ownership are exercised",
+      "right_doc_given": true,
+      "article_mentioned": true,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "The 1926 Slavery Convention defines slavery as **“the status or condition of a person over whom any or all of the powers attaching to the right of ownership are exercised.”** [3] (Article I) and this wording is reiterated in the Supplementary Convention’s definition of slavery [1] (Article 7(a)).",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_044",
+          "title": "Supplementary Convention on the Abolition of Slavery",
+          "article": "Article 7",
+          "url": "http://hrlibrary.umn.edu/instree/f3scas.htm"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_041",
+          "title": "Slavery Servitude Forced Labour and Similar Institutions and Practices Convention",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/f1sc.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_041",
+          "title": "Slavery Servitude Forced Labour and Similar Institutions and Practices Convention",
+          "article": "Article I",
+          "url": "http://hrlibrary.umn.edu/instree/f1sc.htm"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_044",
+          "title": "Supplementary Convention on the Abolition of Slavery",
+          "article": "Article 1",
+          "url": "http://hrlibrary.umn.edu/instree/f3scas.htm"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_041",
+          "title": "Slavery Servitude Forced Labour and Similar Institutions and Practices Convention",
+          "article": "Article 4",
+          "url": "http://hrlibrary.umn.edu/instree/f1sc.htm"
+        }
+      ]
+    },
+    {
+      "id": "q29",
+      "type": "no-article",
+      "question": "What do the Beijing Rules say about the age of criminal responsibility?",
+      "expected_title": "United Nations Standard Minimum Rules for the Administration of Juvenile Justice",
+      "expected_article": null,
+      "answer_quote": "shall not be fixed at too low an age level",
+      "right_doc_given": true,
+      "article_mentioned": null,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "The Beijing Rules (the United Nations Standard Minimum Rules for the Administration of Juvenile Justice) say that:\n\n* If a legal system recognises an age of criminal responsibility, that age must **not be set at an unduly low level**; it should reflect the child’s emotional, mental and intellectual maturity[1].  \n* The Rules urge states to agree on a **reasonable minimum age** internationally, noting that the current minimum age varies widely and should be based on whether a child can understand the moral and psychological dimensions of criminal responsibility[2].  \n* They also acknowledge that **national age limits differ** – ranging from as low as 7 years to 18 years or higher – and that each state may set its own limit in line with its legal, social and cultural context[5].",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_133",
+          "title": "United Nations Standard Minimum Rules for the Administration of Juvenile Justice",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/j3unsmr.htm"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_133",
+          "title": "United Nations Standard Minimum Rules for the Administration of Juvenile Justice",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/j3unsmr.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_133",
+          "title": "United Nations Standard Minimum Rules for the Administration of Juvenile Justice",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/j3unsmr.htm"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_133",
+          "title": "United Nations Standard Minimum Rules for the Administration of Juvenile Justice",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/j3unsmr.htm"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_133",
+          "title": "United Nations Standard Minimum Rules for the Administration of Juvenile Justice",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/j3unsmr.htm"
+        }
+      ]
+    },
+    {
+      "id": "q30",
+      "type": "no-article",
+      "question": "What do the UN Principles for Older Persons say about food and housing?",
+      "expected_title": "United Nations Principles for Older Persons",
+      "expected_article": null,
+      "answer_quote": "Older persons should have access to adequate food, water, shelter",
+      "right_doc_given": true,
+      "article_mentioned": null,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "The Principles state that older persons “should have access to adequate food, water, **shelter** (housing), clothing and health care”[1].",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_082",
+          "title": "United Nations Principles for Older Persons",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/unprinciples-olderpersons.html"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_082",
+          "title": "United Nations Principles for Older Persons",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/unprinciples-olderpersons.html"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_082",
+          "title": "United Nations Principles for Older Persons",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/unprinciples-olderpersons.html"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_082",
+          "title": "United Nations Principles for Older Persons",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/unprinciples-olderpersons.html"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_082",
+          "title": "United Nations Principles for Older Persons",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/unprinciples-olderpersons.html"
+        }
+      ]
+    },
+    {
+      "id": "q31",
+      "type": "no-article",
+      "question": "Can a soldier avoid responsibility by saying he was following orders, under the Nuremberg Principles?",
+      "expected_title": "Principles of International Law Recognized in the Charter of the Nuremberg Tribunal",
+      "expected_article": null,
+      "answer_quote": "does not relieve him from responsibility under international law",
+      "right_doc_given": true,
+      "article_mentioned": null,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "No. Under the Nuremberg Principles a person is not excused from criminal responsibility merely because he acted on orders from his government or a superior; responsibility remains unless it can be shown that no moral choice was actually possible. [1] Principle IV.",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_113",
+          "title": "Principles of International Law Recognized in the Charter of the Nuremberg Tribunal",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/1950a.htm"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_113",
+          "title": "Principles of International Law Recognized in the Charter of the Nuremberg Tribunal",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/1950a.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_113",
+          "title": "Principles of International Law Recognized in the Charter of the Nuremberg Tribunal",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/1950a.htm"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_016",
+          "title": "Convention with Respect to the Laws and Customs of War on Land",
+          "article": "Article 8",
+          "url": "http://hrlibrary.umn.edu/instree/hague-convention-1899.html"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_059",
+          "title": "Guiding Principles on Internal Displacement",
+          "article": "",
+          "url": "http://hrlibrary.umn.edu/instree/GuidingPrinciplesonInternalDisplacement.htm"
+        }
+      ]
+    },
+    {
+      "id": "q32",
+      "type": "old-style",
+      "question": "According to The Laws of War on Land, can armies use any means they want to harm the enemy?",
+      "expected_title": "The Laws of War on Land",
+      "expected_article": "Article 4",
+      "answer_quote": "The laws of war do not recognize in belligerents an unlimited liberty as to the means of injuring the enemy",
+      "right_doc_given": true,
+      "article_mentioned": false,
+      "has_citation": true,
+      "said_not_found": false,
+      "answer": "No. The Laws of War on Land expressly state that belligerents do **not** have unlimited liberty in the means of injuring the enemy; they must refrain from needless severity, perfidious, unjust, or tyrannical acts[3].",
+      "sources": [
+        {
+          "number": 1,
+          "doc_id": "doc_099",
+          "title": "The Laws of War on Land",
+          "article": "Article 62",
+          "url": "http://hrlibrary.umn.edu/instree/1880a.htm"
+        },
+        {
+          "number": 2,
+          "doc_id": "doc_099",
+          "title": "The Laws of War on Land",
+          "article": "Article 32",
+          "url": "http://hrlibrary.umn.edu/instree/1880a.htm"
+        },
+        {
+          "number": 3,
+          "doc_id": "doc_099",
+          "title": "The Laws of War on Land",
+          "article": "Article 4",
+          "url": "http://hrlibrary.umn.edu/instree/1880a.htm"
+        },
+        {
+          "number": 4,
+          "doc_id": "doc_099",
+          "title": "The Laws of War on Land",
+          "article": "Article 19",
+          "url": "http://hrlibrary.umn.edu/instree/1880a.htm"
+        },
+        {
+          "number": 5,
+          "doc_id": "doc_099",
+          "title": "The Laws of War on Land",
+          "article": "Article 71",
+          "url": "http://hrlibrary.umn.edu/instree/1880a.htm"
+        }
+      ]
+    }
+  ]
+}

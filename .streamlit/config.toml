@@ -1,0 +1,59 @@
+# Lexag look: navy (trust), antique gold (only logo, citation markers, focus), ivory paper.
+[server]
+enableStaticServing = true   # serves app/static/ (the self-hosted fonts)
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#14233C"            # navy: buttons, send button
+backgroundColor = "#FAF7F0"         # ivory page
+secondaryBackgroundColor = "#FFFFFF"  # white input fields
+textColor = "#1E2430"
+linkColor = "#14233C"
+borderColor = "#E4DAC4"             # thin warm borders and dividers
+showWidgetBorder = true
+baseRadius = "8px"
+font = "Inter, sans-serif"
+headingFont = "SourceSerif, serif"
+baseFontSize = 16
+paddingTop = "3rem"                 # less empty space above the quote
+headingFontSizes = ["2.1rem"]   # h1: one line on desktop, calm on mobile
+headingFontWeights = [600, 600]  # Source Serif 4 SemiBold (the bundled weight)
+
+[theme.sidebar]
+backgroundColor = "#14233C"         # navy
+textColor = "#FAF7F0"               # ivory
+primaryColor = "#C5A253"            # gold focus ring
+linkColor = "#FAF7F0"
+secondaryBackgroundColor = "rgba(250, 247, 240, 0.08)"  # ivory tint for hover/open rows
+borderColor = "rgba(250, 247, 240, 0.22)"           # ivory hairlines
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/Inter-Regular.woff2"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/Inter-Medium.woff2"
+weight = 500
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/Inter-SemiBold.woff2"
+weight = 600
+
+[[theme.fontFaces]]
+family = "SourceSerif"
+url = "app/static/fonts/SourceSerif4-Regular.woff2"
+weight = 400
+
+[[theme.fontFaces]]
+family = "SourceSerif"
+url = "app/static/fonts/SourceSerif4-SemiBold.woff2"
+weight = 600

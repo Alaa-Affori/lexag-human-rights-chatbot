@@ -2,7 +2,11 @@
 
 When a search result is one part of a long article, the passage is the WHOLE article
 (all its parts joined), so the answer cannot be in a part the chatbot never sees.
+
+Each search is recorded in LangSmith when LANGSMITH_TRACING=true (see generation.py).
 """
+from langsmith import traceable
+
 from embedding import get_embeddings, get_store
 
 DEFAULT_METHOD = "C_article"
@@ -42,6 +46,22 @@ def expand(store, chunk_id, md):
     return [p[0] for p in parts], join_parts(parts)
 
 
+def _trace_inputs(inputs):
+    """What LangSmith records for the search step (never the store or model objects)."""
+    return {"question": inputs.get("question"), "k": inputs.get("k"),
+            "method": inputs.get("method")}
+
+
+def _trace_outputs(passages):
+    """Show the found articles in LangSmith as documents."""
+    return {"documents": [{"type": "Document", "page_content": p["text"],
+                           "metadata": {"doc_id": p["doc_id"], "title": p["title"],
+                                        "article": p["article"], "url": p["url"]}}
+                          for p in passages]}
+
+
+@traceable(run_type="retriever", name="Search articles",
+           process_inputs=_trace_inputs, process_outputs=_trace_outputs)
 def retrieve(question, k=5, method=DEFAULT_METHOD, embeddings=None, store=None):
     """Return up to k passages: dicts with doc_id, title, url, article, text, chunk_ids."""
     store = store or get_store(method, embeddings or get_embeddings())
